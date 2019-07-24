@@ -10,7 +10,7 @@ See the general landing page of Work Zone Data Working Group on GeoPlatform [her
 ***
 ## **Work Zone Data Working Group Charter**
 
- [Charter](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
+ [Charter-July 2019](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 
 
 
