@@ -3,16 +3,17 @@
 * Virtual 
 
 **Purpose:**
-* Formalize the Work Zone Data Working Group (WZDWG), review the Charter, and elect a Chair. 
-* Clarify roles and responsibilities of this working group in maintaining and updating the work zone data specification. 
-* Establishing milestones and governance. 
+* Formalize and launch the Work Zone Data Working Group (WZDWG). 
+* Clarify roles and responsibilities, milestones, and governance. 
+ 
 
 **Intended Outcomes:**
-* Build momentum and excitement for expanding the specification and formalizing its governance 
-* Elect a chair (and co-chair) for the working group
-* Reach agreement on a voting process for changes to the WZDx specification and WG charter
-* Establish a subgroup to begin development of Version 2 of the WZDx specification (Establish other subgroups as identified in the discussion)
-* Agreement on a bi-annual (or more frequent) meeting cadence & milestones for the next year
+* Momentum and excitement for expanding specification development and adoption.
+* Elect chair (and co-chair).
+* Agreed-to voting process for changes to the WZDx specification and WG charter.
+* Establish subgroup to begin development of Version 2 of the WZDx specification.
+* Agreement on meeting cadence and milestones for the next year.
+
 
 
 **Agenda**
@@ -29,3 +30,9 @@
 * Operations and Collaboration
 * Meeting cadence 
 * Chair and Co-Chair
+
+**Open Discussion**
+* Nomination of co-chair – via email 
+* Review initial subgroup suggestions
+* GitHub orientation needs
+* Key technical references
