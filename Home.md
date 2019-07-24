@@ -9,4 +9,4 @@ See the general landing page of Work Zone Data Working Group on GeoPlatform [her
 
 ***
 **Meetings**
-* 2019-07-25: kick-off meeting: , recording
+* 2019-07-25: kick-off meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2019-07-25), recording
