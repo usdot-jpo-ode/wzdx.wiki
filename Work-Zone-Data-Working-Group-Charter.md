@@ -93,8 +93,7 @@ activities, and/or matters of urgency consistent with the larger FGDC community 
 come from FGDC Office of the Secretariat, FGDC Coordination Group, or FGDC Member Agencies. The WZDWG, through
 the Chair, will submit content for the FGDC Annual Report each year, as requested by the FGDC Secretariat.
 The WZDWG will maintain information about its activities on the GeoPlatform Communities web site
-at https://www.geoplatform.gov/resources/communities/. A reference to the WZDWG Website shall be established on
-fgdc.gov
+at https://www.geoplatform.gov/resources/communities/. A reference to the WZDWG Website shall be established on [fgdc.gov](https://www.fgdc.gov/)
 ## **APPROVALS**
 This Charter will remain in effect until amended or replaced or until terminated by the Transportation Subcommittee
 Chair, the FGDC Steering Committee, or FGDC Coordination Group. This Charter will be posted on the GeoPlatform
