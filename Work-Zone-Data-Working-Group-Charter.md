@@ -1,5 +1,3 @@
-# **Work Zone Data Working Group Charter**
-
 ## **PURPOSE**
 The Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) Work Zone Data Working Group
 (WZDWG) extends the United States Road Specification (USRS) to accommodate work zones. The WZDWG defines
