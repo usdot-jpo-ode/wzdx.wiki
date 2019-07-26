@@ -31,8 +31,7 @@
 **Discussion Summary**
 WZDWG Charter was reviewed and following points were highlighted:
 * Yearly Charter Review - flexible document that will be reviewed and updated if necessary on annual basis. Comments to Charter are welcomed. 
-
-* Voting Options
+* Voting Options - 
 * Establishing Subgroups
 * Operations and Collaboration
 * Meeting cadence 
