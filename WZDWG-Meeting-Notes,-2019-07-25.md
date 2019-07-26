@@ -1,5 +1,6 @@
 **Attendees**
 * In-person
+
 * Virtual 
 
 **Purpose:**
@@ -28,8 +29,9 @@
 
 
 **Discussion Summary**
+WZDWG Charter was reviewed and following points were highlighted:
+* Yearly Charter Review - flexible document that will be reviewed and updated if necessary on annual basis. Comments to Charter are welcomed. 
 
-* Yearly Charter Review
 * Voting Options
 * Establishing Subgroups
 * Operations and Collaboration
@@ -41,3 +43,9 @@
 * Review initial subgroup suggestions
 * GitHub orientation needs
 * Key technical references
+
+**Action Items and Next Steps**
+* Derald Dudley - send out follow up email to all members with meeting minutes and action items on Friday 07/26/2019.
+* If interested in particpating in the WZDx v2 Specification Subgroup, which requires more active engagement, email ettefagh_mahsa@bah.com. Additionally, have your Subgroup member(s) fill out this Doodle Poll to identify the time of that subgroup’s first technical meeting 
+* If interested in learning more about the FGDC’s broader US Road Specification Working Group, please contact Derald.Dudley@dot.gov
+* All- review WZDWG Charter and provide any final feedback/comments through the ballot email by Monday 07/29/2019. 
