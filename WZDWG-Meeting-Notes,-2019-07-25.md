@@ -25,15 +25,15 @@
 * 2:40 - 3:00 - Open Discussion
 * 3:00 - 3:05 - Action Items and Next Steps
 
-**Follow up actions**
-
 
 **Discussion Summary**
 WZDWG Charter was reviewed and following points were highlighted:
 * Yearly Charter Review - flexible document that will be reviewed and updated if necessary on annual basis. Comments to Charter are welcomed. 
-* Voting Options - 
-* Establishing Subgroups
-* Operations and Collaboration
+* Voting Options - voting members will need to be publishing/consuming work zone data
+* Establishing Subgroups - every subgroup under this working group must develop a charter with objectives, activities, milestones, and schedule. **Work Zone Data Exchange Specifications Update Subgroup** is the first  to be establish and they will be meeting frequently, working on specific tasks. They will focus on proposing updates and changes for the second version of the WZDx specifications to be released by end of 2019.  
+ 
+* Operations and Collaboration - documents and meeting notes should be shared via GitHub Wiki page. Proposed updates should be submitted via pull request, questions via issues. 
+
 * Meeting cadence 
 * Chair and Co-Chair
 
@@ -42,6 +42,10 @@ WZDWG Charter was reviewed and following points were highlighted:
 * Review initial subgroup suggestions
 * GitHub orientation needs
 * Key technical references
+
+Michael Schnuerle - Louisville offered a an introduction to the Open Mobility Foundation. A non profit currently run by 15 cities, but it has a tech committee that is made of cities and private companies in the transportation space to work on data standards and open source tools. In the coming weeks/months it should be more organized and formed to talk about possibly helping out with the WZDx effort.
+
+
 
 **Action Items and Next Steps**
 * Derald Dudley - send out follow up email to all members with meeting minutes and action items on Friday 07/26/2019.
