@@ -35,7 +35,7 @@ WZDWG Charter was reviewed and following points were highlighted:
 * Operations and Collaboration - documents and meeting notes should be shared via GitHub Wiki page. Proposed updates should be submitted via pull request, questions via issues. 
 
 * Meeting cadence 
-* Chair and Co-Chair
+* Chair and Co-Chair - yearly elections for the Chair and Co-Chair of this working group will be held. U.S. DOT has nominated Ariel Gold, Data Program Manager at U.S. DOT, as the Chair and Federal representative, along with Derald Dudley serving as the active FGDC sponsor for this working group.
 
 **Open Discussion**
 * Nomination of co-chair – via email 
