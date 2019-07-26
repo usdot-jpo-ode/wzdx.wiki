@@ -28,14 +28,14 @@
 
 **Discussion Summary**
 WZDWG Charter was reviewed and following points were highlighted:
-* Yearly Charter Review - flexible document that will be reviewed and updated if necessary on annual basis. Comments to Charter are welcomed. 
-* Voting Options - voting members will need to be publishing/consuming work zone data
-* Establishing Subgroups - every subgroup under this working group must develop a charter with objectives, activities, milestones, and schedule. **Work Zone Data Exchange Specifications Update Subgroup** is the first  to be establish and they will be meeting frequently, working on specific tasks. They will focus on proposing updates and changes for the second version of the WZDx specifications to be released by end of 2019.  
+* **Yearly Charter Review** - flexible document that will be reviewed and updated if necessary on annual basis. Comments to Charter are welcomed. 
+* **Voting Options** - voting members will need to be publishing/consuming work zone data
+* **Establishing Subgroups** - every subgroup under this working group must develop a charter with objectives, activities, milestones, and schedule. **Work Zone Data Exchange Specifications Update Subgroup** is the first  to be establish and they will be meeting frequently, working on specific tasks. They will focus on proposing updates and changes for the second version of the WZDx specifications to be released by end of 2019.  
  
-* Operations and Collaboration - documents and meeting notes should be shared via GitHub Wiki page. Proposed updates should be submitted via pull request, questions via issues. 
+* **Operations and Collaboration** - documents and meeting notes should be shared via GitHub Wiki page. Proposed updates should be submitted via pull request, questions via issues. 
 
-* Meeting cadence 
-* Chair and Co-Chair - yearly elections for the Chair and Co-Chair of this working group will be held. U.S. DOT has nominated Ariel Gold, Data Program Manager at U.S. DOT, as the Chair and Federal representative, along with Derald Dudley serving as the active FGDC sponsor for this working group.
+* **Meeting cadence** - WZDWG will hold biannual meetings with the next one tentatively scheduled for OCtober 31, 2019. Specifications Subgroup will meet more frequently. Next meeting to be scheduled early August 2019. 
+* **Chair and Co-Chair** - yearly elections for the Chair and Co-Chair of this working group will be held. U.S. DOT has nominated Ariel Gold, Data Program Manager at U.S. DOT, as the Chair and Federal representative, along with Derald Dudley serving as the active FGDC sponsor for this working group.
 
 **Open Discussion**
 * Nomination of co-chair – via email 
