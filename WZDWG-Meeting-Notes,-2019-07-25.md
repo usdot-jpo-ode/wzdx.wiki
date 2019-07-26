@@ -39,6 +39,7 @@ WZDWG Charter was reviewed and following points were highlighted:
 
 **Open Discussion**
 * Nomination of co-chair – via email 
+ * Working Group Federal Chair nominations will be voted on 
 * Review initial subgroup suggestions
 * GitHub orientation needs
 * Key technical references
