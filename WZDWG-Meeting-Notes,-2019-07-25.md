@@ -17,7 +17,12 @@
 
 
 **Agenda**
-
+2:00 - 2:05 - Sign in and Welcome
+2:05 - 2:20 - Introduction to the Work Zone Data Exchange – (Ariel Gold)
+2:20 - 2:30 - Introduction to the Federal Geographic Data Committee (FGDC) and the National Spatial Data Infrastructure (NSDI) – (Derald Dudley) 
+2:30 - 2:40 - Working Group Governance and Norms via WZDWG Charter – (Ariel Gold)
+2:40 - 3:00 - Open Discussion
+3:00 - 3:05 - Action Items and Next Steps
 
 **Follow up actions**
 
