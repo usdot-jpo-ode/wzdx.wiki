@@ -1,7 +1,73 @@
-**Attendees**
-* In-person
+**In-person Attendees**
+* USDOT ITS JPO - Ariel Gold
+* USDOT BTS - Derald Dudley
+* Volpe - Nate Deshmukh Towery
+* AASHTO - Venkat Nallamothu
+* ICF - Rachel Ostroff
+* Booz Allen Hamilton - Ashley Spurlock
+* Booz Allen Hamilton - Mahsa Ettefagh
+* Booz Allen Hamilton - Eric Ricciardi
 
-* Virtual 
+
+**Virtual Attendees**
+* AASHTO - Patrick Zelinski
+* City of Austin - Tracy Linder
+* City of Austin - Jason JonMichael
+* City of Boston - Paul Taylor
+* City of Pittsburgh - Tosh Chambers
+* City of Pittsburgh - James Otoole
+* DeepMap	- Chris Stapleton
+* FAST at Regional Transportation Commission of Southern Nevada - Brian Hoeft
+* FAST at Regional Transportation Commission of Southern Nevada - Theresa Gaisser
+* Gannett Fleming	- Mike Davidson
+* General Motors	- David Craig
+* Google Cloud - Sandra Cheng
+* ICF - Polly Okunieff
+* ICF - Shweta Satyan
+* INRIX - Amy Lopez
+* Iowa DOT - Sinclair Stolle
+* ITE - Siva Narla
+* Kentucky DOT - Chris Lambert 
+* Los Angeles Metropolitan Transportation Authority - Kali Fogle
+* Louisville Metro Government - Michael Schnuerle
+* Lyft - John Maddox
+* Lyft - Charlotte Tao
+* Mapbox - Thomas Lee
+* Mapbox - Mikel Maron
+* Maricopa County DOT - Faisal Saleem
+* Massachusetts DOT - James Danila
+* Michigan DOT - Chris Brookes
+* Michigan DOT - Elise Feldpausch 
+* Nissan North America, Inc. - Alex Cardinali
+* Noblis - Kellen Shain
+* Oregon DOT - Joseph Kuenzi 
+* Panasonic - Lauren Cordova 
+* Pennsylvania DOT - Daniel Farley
+* Pennsylvania Turnpike Authority - John Parker
+* Pennsylvania Turnpike Authority - Michael Pack
+* Pennsylvania Turnpike Authority - Tim Scanlon
+* Pennsylvania Turnpike Authority - Thomas Macchione
+* Seattle DOT - Craig Moore
+* SharedStreets - Kevin Webb
+* SharedStreets - Indraneel Purohit
+* Trillium Transit - Aaron Atrim
+* Uber - Miriam Chaum
+* Uber ATG - Sammy Ghorbanian
+* USDOT FHWA - Deborah Curtis
+* USDOT FHWA - John Corbin
+* USDOT FHWA - John Harding
+* USDOT FHWA Safety - Abdul Zineddin
+* USDOT FTA - David Schneider
+* Ver-mac	- Serge Beaudry
+* Ver-mac - Todd Foster
+* Virginia DOT - Rush David
+* Volpe - Leah Pickett
+* Washington State DOT - Daniela Bremmer
+* Waze - Dani Simons
+* Woolpert - Daniel Michalec
+* Woolpert - Michael Hanowsky
+
+
 
 **Purpose:**
 * Formalize and launch the Work Zone Data Working Group (WZDWG). 
