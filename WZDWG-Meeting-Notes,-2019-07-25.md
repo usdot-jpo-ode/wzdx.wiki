@@ -110,9 +110,17 @@ WZDWG Charter was reviewed and following points were highlighted:
 * GitHub orientation needs
 * Key technical references
 
+Polly Okunieff - ICF: the WZDD includes several types of geographic features including lane curvature, tapering start/end locations, geofencing WZ area, etc.
+
+Sandra Tseng - Google: as a consumer of the data, we need more than just start and end locations
+
 Michael Schnuerle - Louisville offered a an introduction to the Open Mobility Foundation. A non profit currently run by 15 cities, but it has a tech committee that is made of cities and private companies in the transportation space to work on data standards and open source tools. In the coming weeks/months it should be more organized and formed to talk about possibly helping out with the WZDx effort.
 
+Sammy Ghorbanian - Uber asked the question of who were the consumers of the Maricopa feed? Response: The demonstration was with Swift Trucking and Drivewyze.
 
+Iowa DOT offered to share the links of agencies with live feed. 
+
+Q: Would data produced matching the WZ spec be made available through the ITS Data Hub? Response: Maricopa DOT and Iowa DOT have URLs for live feeds publicly available. As of now, we are not aggregating the live feeds but this will be an option in the future. 
 
 **Action Items and Next Steps**
 * Derald Dudley - send out follow up email to all members with meeting minutes and action items on Friday 07/26/2019.
