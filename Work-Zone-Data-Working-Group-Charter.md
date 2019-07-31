@@ -96,7 +96,6 @@ at https://www.geoplatform.gov/resources/communities/. A reference to the WZDWG 
 This Charter will remain in effect until amended or replaced or until terminated by the Transportation Subcommittee
 Chair, the FGDC Steering Committee, or FGDC Coordination Group. This Charter will be posted on the GeoPlatform
 Communities web site at https://www.geoplatform.gov/resources/communities/.
-Derald W. Dudley, FGDC Transportation Subcommittee Chair, 20190503
 Invitees Categories
 ## **Voting Members**
 Members are expected to be active in the development and application of policies related to the creation, publication,
