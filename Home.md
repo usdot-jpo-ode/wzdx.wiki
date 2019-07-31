@@ -14,7 +14,10 @@
 
 *  [Charter-July 2019](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 
+***
+## **Work Zone Data Exchange Specification Subgroup**
 
+*  Charter-August 2019
 
 
 ***
