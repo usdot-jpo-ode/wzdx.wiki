@@ -23,4 +23,4 @@
 ***
 **Meetings**
 * 2019-07-25: kick-off meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2019-07-25), [recording](https://urldefense.proofpoint.com/v2/url?u=https-3A__connectdot.connectsolutions.com_pa8vqh8nly8k_-3FOWASP-5FCSRFTOKEN-3D230f0d00af60021031b95d59345f0db0ebf3aff06707dd76c4b82a4a3a0de7ad&d=DwMFAg&c=f4NRRID3zFYDyClb0wZXwA&r=jzgBGeFBRkw2ubj17vku5rDOpWAuMVIdxZL3_ndppV0&m=th8PLzCP7SYBbMdXlxYq9OnVXdU9GVNTWLUqtjnuniU&s=ngQAU3-iFJaPHkx2b0whpSqkbwUb9MMZO6Xlw4YEv0c&e=)
-* 2019-08-05: WZDx Specification Subgroup meeting: minutes, recording
+* 2019-08-05: WZDx Specification Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-08-05), recording
