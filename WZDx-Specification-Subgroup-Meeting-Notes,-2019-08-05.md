@@ -3,30 +3,19 @@
 
 **Virtual Attendees**
 
-**Purpose:**
-* Formalize and launch the Work Zone Data Exchange (WZDx) Specification Subgroup 
-* Review Subgroup Charter, activities, and milestones
-* Clarify roles and responsibilities, milestones, and governance
-
-
-**Intended Outcomes:**
-* Establish subgroup to begin development of Version 2 of the WZDx specification.
-* Elect and vote on chair (and co-chair)
-* Agree on meeting cadence and milestones for the several months
-* Formalize an agreed-to voting process and collaboration procedures
-
-
-
+**Purpose and Intended Outcomes:**
+* Formalize Work Zone Data Exchange (WZDx) Specification Update Subgroup and begin development of v.2 WZDx spec
+* Discuss Subgroup Charter, activities, meeting cadence 
+* Nomination of Subgroup Co-Chairs
+* Clarify roles and responsibilities and next steps
 
 **Agenda**
-* Sign in and Welcome – (5 mins)
-* Work Zone Data Exchange (WZDx) Specification Subgroup Charter – (15 mins)
-* Elect a Chair/Co-Chair – (10 mins)
-* WZDx Specifications and GitHub Wiki Review – (5 mins)
-* WZDx Data Feed Examples – (10 mins)
-* GSA Data Validation Tool Demo – (5 mins)
-* Action Items and Next Steps – (10 mins)
-
+* Sign in and Welcome 
+* Work Zone Data Exchange (WZDx) Specification Update Subgroup Charter
+* Co-Chairs Nominees
+* WZDx Data Feed Demo
+* WZDx Specifications and GitHub Collaboration Overview
+* Action Items and Next Steps
 
 
 **Discussion Summary**
