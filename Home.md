@@ -8,6 +8,7 @@
 ## **Work Zone Data Specification**
 
 *  [v1.1 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec/full-spec.md)
+*  [v1.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Data-Specification-1.1-FINAL.pdf)
 
 ***
 ## **Work Zone Data Working Group Charter**
