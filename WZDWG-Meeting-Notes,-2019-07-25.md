@@ -68,6 +68,9 @@
 * Woolpert - Michael Hanowsky
 
 
+### **Presentation slides can be accesses** [here](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDWG-Kickoff-Meeting-07252019-FinalSubmitted.pdf)
+
+
 
 **Purpose:**
 * Formalize and launch the Work Zone Data Working Group (WZDWG). 
