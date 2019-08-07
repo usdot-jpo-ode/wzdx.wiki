@@ -62,6 +62,7 @@
 * Woolpert - Qassim Abdullah
 
 
+### **Presentation Slides can be accessed** [here](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-v2-Specification-Subgroup-080519-Meeting-vFinal.pdf)
 
 
 **Purpose and Intended Outcomes:**
