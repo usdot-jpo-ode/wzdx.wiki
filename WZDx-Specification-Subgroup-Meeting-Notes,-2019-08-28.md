@@ -62,5 +62,8 @@
 
 
 **Action Items and Next Steps**
+* Subgroup members to submit issues/pull request based on presented governance/tips by SEP 11th 
+* Subgroup members Provide feedback/solutions on existing issues/pull requests
+* Co-chairs to provide template for submitting issues/pull requests 
 
 
