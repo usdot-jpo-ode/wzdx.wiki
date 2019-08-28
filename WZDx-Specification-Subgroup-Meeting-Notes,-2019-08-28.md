@@ -1,4 +1,37 @@
 **Virtual Attendees**
+* Derald Dudley – BTS
+* Ashley Spurlock, Booz Allen Hamilton
+* Polly Okunieff, ICF
+* Leah Pickett, Volpe Center
+* Heidi Guenin, Trillium Solutions & MobilityData IO
+* David Craig, General Motors
+* Skylar Knickerbocker, Iowa State University
+* Mahsa Ettefagh, Booz Allen Hamilton
+* Serge Beaudry- Ver-Mac
+* Tomas Guerra, OZ Engineering, Phoenix AZ  
+* Craig Moore: Seattle DOT
+* Siva Narla, ITE
+* Indraneel Purohit, SharedStreets
+* Aaron Antrim, Trillium Solutions & MobilityData IO
+* Chuck Felice - Utah Dept. of Transportation
+* Chris Stapleton, DeepMap
+* Kellen Shain, Noblis
+* Michelle Boucher, KCUS (Consultant to MassDOT)
+* Charles Meyer, Colorado DOT
+* Rashmi Brewer, Minnesota DOT
+* Alex Demisch, San Francisco MTA
+* Mike Davidson, PA Turnpike Commission
+* Jacob Brady, KCUS (Consultant to MassDOT)
+* Kali Fogel - RIITS: Regional Integration of Intelligent Transportation Systems
+* Dan Michalec, Woolpert
+* sammy ghorbanian, uber atg
+* Neil Boudreau, MassDOT
+* Theresa Gaisser, Regional transportation Commission of Southern Nevada
+* Charlotte Tao, Lyft
+* Faisal Saleem, Maricopa County DOT
+* David Rush, VA DOT
+* Joseph Kuenzi, OR DOT
+* Dan Farley PennDOT
 
 
 
