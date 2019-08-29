@@ -59,7 +59,29 @@
 
 **Discussion Summary**
 
+**The following four Subgroup Co-chairs were introduced to members:**
+* Skylar Knickerbocker – Research Engineer at Iowa State University, Institute of Transportation
+* Craig Moore – Data and GIS Manager at Seattle DOT, Street Use Division 
+* David Craig – Autonomous Driving Mapping Solutions at General Motors 
+* Serge Beaudry – VP of Products at Ver-Mac 
+Co-Chairs main responsibilities are: 
+* Facilitate/manage/guide subgroup conversation
+* Prioritize pull requests and specification changes for discussion and voting
+* Review subgroup milestones and follow up on action items with specific members
 
+**Best Practices to submitting issues and opening pull requests on GitHub:**
+Best practices from General Transit Feed Specification were shared with the members along with a variety of existing examples. Members were encourage to consider following tips as they start their engagement on GitHub: 
+* One specific topic per pull request
+* Extended description/justification of the proposed changes 
+* Provide reference links and detail modification to the spec
+* Active discussion and frequent update by advocate 
+
+**Proposed Prioritization Ranking by Co-chairs:**
+The Co-chairs explained that issues and pull requests will get prioritized and scored based on their complexity, priority, difficulty to implement, capability to collect/provide data element, immediate use cased, etc. Subgroup members were encouraged to submit issues and pull requests with enough details for the co-chairs to be able to prioritize them appropriately. 
+Members were also informed that issues/pull request templates will soon be developed for their use - everyone is able to submit issues/pull requests at any time. 
+
+**Governance:**
+A step by step specification amendment process was covered in the governance section of the slides. This document will be made available on the main GitHub Wiki page for the Subroup's reference. 
 
 **Action Items and Next Steps**
 * Subgroup members to submit issues/pull request based on presented governance/tips by SEP 11th 
