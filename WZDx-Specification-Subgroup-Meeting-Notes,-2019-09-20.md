@@ -1,5 +1,40 @@
 **Virtual Attendees**
 
+* Eric Ricciardi - Booz Allen
+* David Craig - GM
+* Polly Okunieff, ICF
+* Mahsa Ettefagh, Booz Allen 
+* Nate Deshmukh Towery, Volpe 
+* Ashley Spurlock, Booz Allen Hamilton
+* Leah Pickett, Volpe Center
+* Kellen Shain, Noblis
+* Tom Lee, Mapbox
+* Neil Boudreau, MassDOT
+* Cassie Jordan, TxDOT
+* Derald Dudley - BTS
+* Daniel Farley, PennDOT
+* Serge Beaudry- Ver-Mac
+* Chuck Felice - Utah Dept. of Transportation
+* Rachel Ostroff, ICF
+* Craig Moore, Seattle DOT
+* Indraneel Purohit, SharedStreets
+* Jacob Brady, KCUS (Consultant to MassDOT)
+* Jim Williams, INRIX
+* Michelle Boucher, KCUS, Consultant for MassDOT
+* Kali Fogel: RIITS
+* Todd Peterson, FHWA
+* Aaron Antrim, Trillium, consultant to BAH/USDOT
+* Skylar Knickerbocker, Iowa State University
+* Sinclair Stolle, Iowa DOT
+* Joseph Kuenzi Joseph Kuenzi, Oregon DOT
+* Ssammy Ghorbanian, uber ATG
+* Tomas Guerra (OZ)
+* Rashmi Brewer, MnDOT
+* Manjari K. Bhat, Colorado Department of Transportation
+* Dan Sprengeler, Iowa DOT
+* Ryan Ward, City of Austin
+* Sandra Tseng, Google
+
 
 ### **Presentation Slides can be accessed** [here]
 
