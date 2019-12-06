@@ -6,7 +6,7 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 
 * See a Work Zone Data Exchange (WZDx) webinar recording from February 26, 2019 [here ](https://itsa.adobeconnect.com/_a932559885/pbniwiub81oi/?proto=true) and the associated [slides](https://www.its.dot.gov/resources/pdf/WZDx_Webinar_Presentation_26FEB2019.pdf). This webinar provides an overview and update on the WZDx project as well as the v1.1 data specification walkthrough.
 
-* If you like to be added to WZDWG or any of its subgroups, please send an email to 
+* If you like to join WZDWG or any of its subgroups, please send an email to [avdx@dot.gov](avdx@dot.gov)
 
 ***
 ## **Work Zone Data Specification**
