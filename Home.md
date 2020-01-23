@@ -1,10 +1,10 @@
 # **Work Zone Data Working Group Collaboration**
 
-The Work Zone Data Working Group (WZDWG), established under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) will maintain the specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. The WZDWG’s priority has been to develop version 2.0 of the WZDx based on lessons learned from v1.1 and new insights from the user community.
+The Work Zone Data Working Group (WZDWG), established under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) will maintain the specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. The WZDWG’s priority has been to develop version 2.0 of the Work Zone Data Exchange (WZDx) Specification based on lessons learned from v1.1 and new insights from the user community.
 
 * See the general landing page of Work Zone Data Working Group on GeoPlatform [here](https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/).
 
-* See a Work Zone Data Exchange (WZDx) webinar recording from February 26, 2019 [here ](https://itsa.adobeconnect.com/_a932559885/pbniwiub81oi/?proto=true) and the associated [slides](https://www.its.dot.gov/resources/pdf/WZDx_Webinar_Presentation_26FEB2019.pdf). This webinar provides an overview and update on the WZDx project as well as the v1.1 data specification walkthrough.
+* See a WZDx webinar recording from February 26, 2019 [here ](https://itsa.adobeconnect.com/_a932559885/pbniwiub81oi/?proto=true) and the associated [slides](https://www.its.dot.gov/resources/pdf/WZDx_Webinar_Presentation_26FEB2019.pdf). This webinar provides an overview and update on the WZDx project.
 
 * If you like to join WZDWG or any of its subgroups, please send an email to [avdx@dot.gov](avdx@dot.gov)
 
