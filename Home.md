@@ -1,6 +1,6 @@
 # **Work Zone Data Working Group Collaboration**
 
-The Work Zone Data Working Group (WZDWG), established under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) will maintain the specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. Currently, the WZDWG’s priority is to update WZDx v1.1, developing version 2.0 of the specification based on lessons learned from v1.1 and new insights from the user community.
+The Work Zone Data Working Group (WZDWG), established under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) will maintain the specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. The WZDWG’s priority has been to develop version 2.0 of the WZDx based on lessons learned from v1.1 and new insights from the user community.
 
 * See the general landing page of Work Zone Data Working Group on GeoPlatform [here](https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/).
 
@@ -11,8 +11,9 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 ***
 ## **Work Zone Data Specification**
 
-*  [v1.1 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec/full-spec.md)
+*  [v2 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec/full-spec.md)
 *  [v1.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Data-Specification-1.1-FINAL.pdf)
+*  v2 spec pdf to come 
 
 ***
 ## **Work Zone Data Working Group Charter**
