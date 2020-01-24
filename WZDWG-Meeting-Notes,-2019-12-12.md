@@ -217,5 +217,84 @@
     <td class="tg-yw4l">Yes</td>
     <td class="tg-yw4l">Yes</td>
   </tr>
-
-</table>
+  <tr>
+    <td class="tg-yw4l">Utah DOT</td>
+    <td class="tg-yw4l">Lisa Miller</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Utah DOT</td>
+    <td class="tg-yw4l">Chuck Felice</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Virginia DOT</td>
+    <td class="tg-yw4l">David Rush</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Wyoming DOT</td>
+    <td class="tg-yw4l">Vince Garcia</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Castle Rock</td>
+    <td class="tg-yw4l">Kristin Virshbo</td>
+    <td class="tg-yw4l">Non-voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Nexar</td>
+    <td class="tg-yw4l">Preston Read</td>
+    <td class="tg-yw4l">Non-voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Ver-mac</td>
+    <td class="tg-yw4l">Serge Beaudry</td>
+    <td class="tg-yw4l">Non-voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Panasonic</td>
+    <td class="tg-yw4l">Lauren Cordova</td>
+    <td class="tg-yw4l">Non-voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+ </table>
