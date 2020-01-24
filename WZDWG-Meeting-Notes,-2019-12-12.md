@@ -81,3 +81,141 @@
 
 **Discussion Summary**
 * 6 prioritized pull requests were discussed with the WZDWG members for their review and voting
+
+
+**Update**
+* Final Voting results for version 2 proposed changes are listed below. All changes received minimum required votes. 
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Organization</b></th>
+    <th class="tg-yw4l"><b>POC Name</b></th>
+    <th class="tg-yw4l"><b>Voting Member</b></th>
+    <th class="tg-yw4l"><b>GeoJSON PR</b></th>
+    <th class="tg-yw4l"><b>Relational Model PR</b></th>
+    <th class="tg-yw4l"><b>Restriction PR</b></th>
+    <th class="tg-yw4l"><b>Work Type PR</b></th>
+    <th class="tg-yw4l"><b>Grammar PR</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">City of Detroit</td>
+    <td class="tg-yw4l">Mark de la Vergne</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">INRIX</td>
+    <td class="tg-yw4l">Jim Williams</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Kentucky DOT</td>
+    <td class="tg-yw4l">Drew Clark</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Mapbox</td>
+    <td class="tg-yw4l">Mikel Maron</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Maricopa County DOT</td>
+    <td class="tg-yw4l">Faisal Saleem</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Massachusetts DOT</td>
+    <td class="tg-yw4l">Neil Boudreau</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Michigan DOT</td>
+    <td class="tg-yw4l">Elise Feldpausch</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Minnesota DOT</td>
+    <td class="tg-yw4l">Daniel Rokenbrodt</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Oregon DOT</td>
+    <td class="tg-yw4l">Joseph Kuenzi</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Pennsylvania DOT</td>
+    <td class="tg-yw4l">Daniel Farley</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Seattle DOT</td>
+    <td class="tg-yw4l">Craig Moore</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">USDOT ITS JPO</td>
+    <td class="tg-yw4l">Ariel Gold</td>
+    <td class="tg-yw4l">Voting</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+</table>
