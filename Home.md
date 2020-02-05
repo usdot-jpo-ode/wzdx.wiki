@@ -11,7 +11,7 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 ***
 ## **Work Zone Data Specification**
 
-*  [v2 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec/full-spec.md)
+*  [v2 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec.md)
 *  [v1.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Data-Specification-1.1-FINAL.pdf)
 *  v2 spec pdf to come 
 
@@ -36,3 +36,4 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 * 2019-10-21: WZDx Specification Subgroup meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-10-21), [recording](https://connectdot.connectsolutions.com/p6us1t8gp2uq/)
 * 2019-11-12: WZDx Specification Subgroup meeting #5: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-11-12), [recording](https://connectdot.connectsolutions.com/p2ox3i9y7wrz)
 * 2019-12-12: WZDWG meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2019-12-12), [recording](https://connectdot.connectsolutions.com/ps5uzwe0nq2k/)
+* 2020-04-05: WZDWG meeting #3: [minutes], [recording]
