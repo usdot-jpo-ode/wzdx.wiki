@@ -70,4 +70,11 @@
 
 **Discussion Summary**
 
+* Major updates to WZDWG Charter was discussed
+
+*Three Subgroups under WZDWG was proposed:
+  * V3 Specification Update Subgroup - This subgroup will review and recommend WZDx specification updates to the larger WZDWG. This subgroup will be the lead steward in making changes to v2 of the WZDx Specification and managing future development of the specification. Focus will be on defining explicit, comprehensive, and consistent definitions of the features, attributes, and vocabulary needed to effectively model work zone activity data.
+  *  Workers Presence Subgroup - This subgroup will be the lead steward in highlighting the importance of putting construction workers “on the map”, i.e., making them [digitally] visible in work zones. This subgroup will focus on proposing methods to provide real-time, on-the-ground information to make work zone data more complete and useful as a tool for improving the safety of work zone workers as well as motorists. The long-term goal of this subgroup is to encourage the incorporation of work zone information into navigation applications and consumer maps, alerting drivers to reduce speed and signaling to autonomous vehicles to transfer control to a human driver ahead of time. 
+  * Technical Assistance Subgroup - This subgroup will educate data producers and consumers on how to access the WZDx’s most recent specification and achieve data conformity. This subgroup will be the lead steward in developing and reviewing business rules and best practices for setting up WZDx feeds or updating current feeds as new versions of the specification are released. The members of this subgroup will review and propose validation tools for setting up feeds to comply with the WZDx specification as well as provide technical guidance to adopters.
+ 
 
