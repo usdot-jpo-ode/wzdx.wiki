@@ -12,8 +12,9 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 ## **Work Zone Data Specification**
 
 *  [v2 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec.md)
+*  [v2 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/02/Work_Zone_Data_Exchange_v2_Specification.pdf) 
 *  [v1.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Data-Specification-1.1-FINAL.pdf)
-*  v2 spec pdf to come 
+
 
 ***
 ## **Work Zone Data Working Group Charter**
