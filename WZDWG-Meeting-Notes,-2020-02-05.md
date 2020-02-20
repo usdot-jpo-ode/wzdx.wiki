@@ -44,7 +44,7 @@
 * Rashmi Vrewer - MNDOT
 
 
-### **Presentation slides can be accesses** [here]
+### **Presentation slides can be accessed** [here]
 
 
 **Purpose:**
