@@ -22,11 +22,19 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 *  [Charter-February 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 
 ***
-## **Work Zone Data Exchange Specification Update Subgroup**
+## **v3 Specification Update Subgroup**
 
-*  [Charter-August 2019](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Charter) 
+* Charter-March 2020 
+* [Charter-August 2019](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Charter) 
 * Also available in [pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Spec-Subgroup-Charter-August-2019.pdf)
+***
+## **Technical Assistance Subgroup**
 
+* Charter-March 2020 
+***
+## **Workers Presence Subgroup**
+
+* Charter-March 2020 
 
 ***
 **Meetings**
