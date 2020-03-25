@@ -33,7 +33,7 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 ***
 ## **Workers Presence Subgroup**
 
-* Charter-March 2020 
+* [Charter-March 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Workers-Presence-Subgroup-Charter) 
 
 ***
 **Meetings**
