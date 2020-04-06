@@ -1,72 +1,57 @@
 **Virtual Attendees**
 
-* USDOT ITS JPO - Ariel Gold
+* Arizona DOT - Adam Carreon
+* Booz Allen Hamilton  - Eric Ricciardi
+* Booz Allen Hamilton  - Mahsa Ettefagh
+* Castle Rock - Kristin Virshbo
+* City of Austin - Luke Urie
+* Esri - Jon Nystrom
+* Gannett Fleming - Mike Davidson
+* General Motors - David Craig
+* HERE - Weimin Huang
+* Hill and Smith - Todd Hartnett
+* ICF - Polly Okunieff
+* ICF - Rachel Ostroff
+* iCone - Ross Sheckler
+* Iowa DOT - Dan Sprengeler
+* Iowa DOT - Willy Sorenson
+* Iowa State University - Skylar Knickerbocker
+* ITE - Siva Narla
+* IBI Group - Jacob Brady
+* IBI Group - Michelle Boucher
+* Los Angeles Metropolitan Transportation Authority - Kali Fogle
+* Maryland DOT - Carole Delion
+* Minnesota DOT - Rashmi Brewer
+* Missouri DOT - Alex Wassman
+* Missouri DOT - Dan Oesch
+* Nexar - Preston Read 
+* Noblis - Kellen Shain
+* Panasonic - Lauren Cordova 
+* Seattle DOT - Craig Moore
+* SharedStreets - Kevin Webb
+* Shuman Consulting Group, LLC - Valerie Shuman 
+* SWRI - Lynne Randolph
+* Texas DOT - Jianming Ma
+* TomTom - Robert Hoyler
+* Trillium Transit - Aaron Antrim
+* Trillium Transit - Heidi Guenin
+* Uber ATG - Sammy Ghorbanian
 * USDOT BTS - Derald Dudley
-* Booz Allen Hamilton - Mahsa Ettefagh
-* Volpe - Mark Mockett
-* Volpe - Wesley Alford
- Preston Read
- Preston Read
- Daniel Sprengeler
- SIVA NARLA
- Nystrom - Esri
- Michael Hanowsky
- Alex Wassman - MoDOT
- Willy Sorenson
- sammy ghorbanian - Uber ATG
- Brian
- Craig Moore
- Heidi Guenin
- Michelle Boucher, IBI (MassDOT)
- Amy Nelson
- Mariah Lynch (Castle Rock ITS)
- John Gjika - Esri
- Mike Davidson, PA Turnpike
- Qassim Abdullah - Woolpert
- sammy ghorbanian - Uber ATG
- Valerie Shuman
- weimin huang
- Aaron Antrim
- Rob Hoyler, TomTom
- kristin virshbo, castle rock assocaites
- Deborah Curtis (USDOT)
- Sam Waitt (Volpe)
- Rashmi Brewer, MnDOT, CAV-X
- Dan Oesch
- David Rush WYDOT
- Michael Hanowsky
- Lynne Randolph
- Polly Okunieff (ICF)
- Kevin Webb (SharedStreets)
- Jianming Ma (TxDOT)
- John
- Eric Ricciardi
- Husdonj (WSDOT)
- Chuck Felice (UDOT)
- Todd Hartnett
- Rachel Ostroff
- Kali Fogel
- David Rush
- Carole Delion
- Tom Stidham
- Skylar Knickerbocker (Iowa State)
- Luke Urie - ATD/SMO
- Ariel Gold (USDOT)
- Derald W Dudley (USDOT)
- WYDOT - Charlie Bauer
- David Craig @GM
- Adam D. Carreon (ArizonaDOT)
- Kellen Shain (Noblis)
- Lauren Cordova, Panasonic
- Ross Sheckler
- Jacob Brady
- Mahsa Ettefagh - Booz Allen Hamilton
-Nate Deshmukh Towery
- Pier Castonguay (Ver-Mac)
+* USDOT FHWA - Deborah Curtis
+* USDOT ITS JPO - Ariel Gold*
+* USDOT OCIO - Amy Nelson
+* Utah DOT - Chuck Felice
+* Ver-mac - Stephane Lapierre
+* Virginia DOT - David Rush
+* Volpe  - Mark Mockett
+* Volpe  - Nate Deshmukh Towery
+* Volpe  - Wes Alford
+* Washington State DOT - Tom Stidham
+* Woolpert - Michael Hanowsky
+* Woolpert - Qassim Abdullah
+* Wyoming DOT - Charlie Bauer
 
-
-
-### **Presentation Slides can be accessed** [here]
+### **Presentation Slides can be accessed** [here](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/04/WZDx-v3-Specification-Subgroup-Meeting-1-FINAL.pdf)
 
 **Purpose and Intended Outcomes:**
 * Formalize the launch of the WZDx v3 Specification Update Subgroup and introduce Co-Chairs
