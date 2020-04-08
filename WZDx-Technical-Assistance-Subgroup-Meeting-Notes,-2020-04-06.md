@@ -9,31 +9,31 @@
 * **IBI Group** – Jacob Brady, Michelle Boucher
 * **ICF** – Polly Okunieff, Rachel Ostroff
 * **iCone** – Ross Sheckler
-* **INRIX **– Jim Williams
+* **INRIX** – Jim Williams
 * **Iowa DOT** – Sinclair Stolle
 * **Iowa State University** – Skylar Knickerbocker
-* **ITE **– Siva Narla
-* **KYTC **– Drew Clark
-* **MapBox **– Tom Lee
+* **ITE** – Siva Narla
+* **KYTC** – Drew Clark
+* **MapBox** – Tom Lee
 * **Maryland DOT** – Carole Delion
-* **MassDOT **– Neil Boudreau
+* **MassDOT** – Neil Boudreau
 * **Michigan DOT** – Chris Brookes
 * **Minnesota DOT** – Rashmi Brewer
 * **Missouri DOT** – Dan Oesch
-* **Noblis **– Kellen Shain
+* **Noblis** – Kellen Shain
 * **PA Turnpike Commission** – John Parker, Mike Davidson
-* **Panasonic **– Lauren Cordova
-* **RITIS **– Kali Fogel
-* **RTCSNV **– Julia Uravich
-* **Shared Streets** – Kevin Webb
-* **SWRI **– Lynne Randolph
+* **Panasonic** – Lauren Cordova
+* **RITIS** – Kali Fogel
+* **RTCSNC** – Julia Uravich
+* **SharedStreets** – Kevin Webb
+* **SWRI** – Lynne Randolph
 * **Texas DOT** – Jianming Ma
-* **TomTom **– Rob Hoyler
-* **Trillium **– Heidi Guenin, Aaron Antrim
-* **Uber ATG **– Sammy Ghorbanian
+* **TomTom** – Rob Hoyler
+* **Trillium** – Heidi Guenin, Aaron Antrim
+* **Uber ATG** – Sammy Ghorbanian
 * **USDOT BTS** – Derald Dudley
-* **USDOT FHWA **– Deb Curtis
-* **USDOT ITS JPO **– Ariel Gold
+* **USDOT FHWA** – Deb Curtis
+* **USDOT ITS JPO** – Ariel Gold
 * **USDOT OCIO** – Amy Nelson
 * **USDOT Volpe Center** – Wesley Alford, Mark Mockett
 * **Utah DOT** – Chuck Felice
