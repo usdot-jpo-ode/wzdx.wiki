@@ -1,47 +1,47 @@
 **Attendees**
-* AASHTO – Venkat Nallamothu
-* Arizona DOT – Adam Carreon, David Haines
-* Booz Allen Hamilton – Eric Ricciardi, Mahsa Ettefagh
-* City of Austin – Luke Urie
-* City of Las Vegas - Gena Kendall
-* General Motors – David Craig
-* HERE – Weimin Huang, Jingwei Xu
-* IBI Group – Jacob Brady, Michelle Boucher
-* ICF – Polly Okunieff, Rachel Ostroff
-* iCone – Ross Sheckler
-* INRIX – Jim Williams
-* Iowa DOT – Sinclair Stolle
-* Iowa State University – Skylar Knickerbocker
-* ITE – Siva Narla
-* KYTC – Drew Clark
-* MapBox – Tom Lee
-* Maryland DOT – Carole Delion
-* MassDOT – Neil Boudreau
-* Michigan DOT – Chris Brookes
-* Minnesota DOT – Rashmi Brewer
-* Missouri DOT – Dan Oesch
-* Noblis – Kellen Shain
-* PA Turnpike Commission – John Parker, Mike Davidson
-* Panasonic – Lauren Cordova
-* RITIS – Kali Fogel
-* RTCSNV – Julia Uravich
-* Shared Streets – Kevin Webb
-* SWRI – Lynne Randolph
-* Texas DOT – Jianming Ma
-* TomTom – Rob Hoyler
-* Trillium – Heidi Guenin, Aaron Antrim
-* Uber ATG – Sammy Ghorbanian
-* USDOT BTS – Derald Dudley
-* USDOT FHWA – Deb Curtis
-* USDOT ITS JPO – Ariel Gold
-* USDOT OCIO – Amy Nelson
-* USDOT Volpe Center – Wesley Alford, Mark Mockett
-* Utah DOT – Chuck Felice
-* Ver-Mac - Pier Castonguay 
-* Virginia DOT – David Rush
-* Washington State DOT – Tom Stidham
-* Woolpert – Qassim Abdullah
-* Wyoming DOT – Charlie Bauer
+* **AASHTO** – Venkat Nallamothu
+* **Arizona DOT** – Adam Carreon, David Haines
+* **Booz Allen Hamilton** – Eric Ricciardi, Mahsa Ettefagh
+* **City of Austin** – Luke Urie
+* **City of Las Vegas** - Gena Kendall
+* **General Motors** – David Craig
+* **HERE** – Weimin Huang, Jingwei Xu
+* **IBI Group** – Jacob Brady, Michelle Boucher
+* **ICF** – Polly Okunieff, Rachel Ostroff
+* **iCone** – Ross Sheckler
+* **INRIX **– Jim Williams
+* **Iowa DOT** – Sinclair Stolle
+* **Iowa State University** – Skylar Knickerbocker
+* **ITE **– Siva Narla
+* **KYTC **– Drew Clark
+* **MapBox **– Tom Lee
+* **Maryland DOT** – Carole Delion
+* **MassDOT **– Neil Boudreau
+* **Michigan DOT** – Chris Brookes
+* **Minnesota DOT** – Rashmi Brewer
+* **Missouri DOT** – Dan Oesch
+* **Noblis **– Kellen Shain
+* **PA Turnpike Commission** – John Parker, Mike Davidson
+* **Panasonic **– Lauren Cordova
+* **RITIS **– Kali Fogel
+* **RTCSNV **– Julia Uravich
+* **Shared Streets** – Kevin Webb
+* **SWRI **– Lynne Randolph
+* **Texas DOT** – Jianming Ma
+* **TomTom **– Rob Hoyler
+* **Trillium **– Heidi Guenin, Aaron Antrim
+* **Uber ATG **– Sammy Ghorbanian
+* **USDOT BTS** – Derald Dudley
+* **USDOT FHWA **– Deb Curtis
+* **USDOT ITS JPO **– Ariel Gold
+* **USDOT OCIO** – Amy Nelson
+* **USDOT Volpe Center** – Wesley Alford, Mark Mockett
+* **Utah DOT** – Chuck Felice
+* **Ver-Mac** - Pier Castonguay 
+* **Virginia DOT** – David Rush
+* **Washington State DOT** – Tom Stidham
+* **Woolpert** – Qassim Abdullah
+* **Wyoming DOT** – Charlie Bauer
 
 **Purpose and Intended Outcomes**
 * Formalize WZDx Technical Assistance Subgroup and introduce Co-Chairs
