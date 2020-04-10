@@ -88,7 +88,6 @@ Next steps and Action Items
 * Keep an eye out for the next call on or around April 30
 * Confirm participation in the Subgroup if you haven’t been added to the roster
 * Subgroup co-chairs will identify and start interviews with v2 early adopters
-* Share examples of technical assistance
 * Subgroup members should add desired topics for technical assistance to a backlog to be addressed in the future and share examples of the possible document formats for best relaying technical assistance
 * Co-chairs initiate development of best practices document based on topics that have already been identified
 * Begin participating in technical assistance forum when it comes online
