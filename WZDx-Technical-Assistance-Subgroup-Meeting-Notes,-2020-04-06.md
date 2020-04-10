@@ -59,13 +59,13 @@
 
 Co-chair Introduction:
 * Chuck Felice is a technology manager at the Utah Department of Transportation. His experience includes software development and GIS management at the UDOT Traffic Operations Center, and four years of experience on the connected vehicle team. 
-* Kevin Webb is a software developer with interest in transportation data. He has experience in open government and with GTFS. SharedStreets builds on what he’s learned from the transit world and applying that to street information (regulation and activity). He’s been interested in road closure data and improving its usefulness for end users.
+* Kevin Webb is a software developer with an interest in transportation data and experience in open government and with GTFS. SharedStreets builds on what he’s learned from the transit world and applying that to street information (regulation and activity). He’s been interested in road closure data and improving its usefulness for end users.
 
 Charter
 * **Purpose:** the Technical Assistance Subgroup will be the lead steward in identifying and prioritizing the technical assistance needs of WZDx data producers and users, and sharing best practices to assist in WZDx adoption
 * **Scope:** the Technical Assistance Subgroup will primarily work in two areas:
     - Documenting early adopters, with the aim of making life easier for other WZDx adopters by capturing how one to three WZDx producers implemented the WZDx specification. 
-    - Cultivating a shared understanding between stakeholders, by moderating and participating in a forum for WZDWG members to share and prioritize frequently asked questions about implementing WZDx. Use the forum to create a prioritized backlog for potential technical assistance activities in the future.
+    - Cultivating a shared understanding between stakeholders, by moderating and participating in a forum for WZDWG members to share and prioritize frequently asked questions about implementing WZDx. The forum will be used to create a prioritized backlog for potential technical assistance activities in the future.
 * **Roles and Responsibilities:**
     - USDOT provides meeting support and communication facilitation
     - Kevin and Chuck facilitate conversations within the Subgroup and any breakout groups from these meetings.
@@ -88,7 +88,8 @@ Next steps and Action Items
 * Keep an eye out for the next call on or around April 30
 * Confirm participation in the Subgroup if you haven’t been added to the roster
 * Subgroup co-chairs will identify and start interviews with v2 early adopters
-* Share examples of form factor for technical assistance
-* Populate backlog and initiate best practices document 
+* Share examples of technical assistance
+* Subgroup members should add desired topics for technical assistance to a backlog to be addressed in the future and share examples of the possible document formats for best relaying technical assistance
+* Co-chairs initiate development of best practices document based on topics that have already been identified
 * Begin participating in technical assistance forum when it comes online
 
