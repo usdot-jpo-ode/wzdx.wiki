@@ -111,8 +111,8 @@ Discussion
 
 Action items
 *	Email mark.mockett.ctr@dot.gov to enroll in the Subgroup if you have not already. Going forward, only confirmed members will receive inputs going forward.
-*	Provide input on additional topics to consider for data producer survey or questions to
-*	Suggestions of survey partners and channels – come up with draft question
+*	Provide input on additional topics or questions for data producer survey
+*	Suggest other survey partners and channels
 
 
 
