@@ -48,3 +48,4 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 * 2020-03-26: WZDx v3 Specification Subgroup meeting #1: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-v3-Specification-Update-Subgroup-Meeting-Notes,-2020-03-26), [recording](https://connectdot.connectsolutions.com/pa2qjvla77fc/)
 * 2020-04-06: Technical Assistance Subgroup meeting #1: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Technical-Assistance-Subgroup-Meeting-Notes,-2020-04-06), [recording](https://connectdot.connectsolutions.com/pg9m54uob62w/)
 * 2020-04-13: Worker Presence Subgroup meeting #1: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-meeting-notes,-2020-04-13), [recording](https://connectdot.connectsolutions.com/pn9y70c3u0at/)
+* 2020-04-29: WZDx v3 Specification Subgroup meeting #2: [minutes], [recording]
