@@ -1,8 +1,45 @@
 **Virtual Attendees**
 
+*Aaron Antrim - Trillium 
+*Nate Deshmukh Towery - Volpe
+*Ariel Gold - USDOT
+*Carole Delion - MDOT SHA
+*Chris Brookes - MDOT
+*Chuck Felice - UDOT
+*Craig Moore - Seattle DOT
+*Dan Sprengeler - IOWA DOT
+*David Craig - GM
+*Deborah Curtis - USDOT
+*Derald W Dudley - USDOT/BTS
+*Eric Ricciardi - Booz Allen
+*Erin Schoon - WIDOT
+*Hua Xiang - Maryland DOT
+*Jacob Brady - IBI Group
+*Jianming Ma - TxDOT
+*Jim Williams - INRIX
+*jingwei xu - Texas DOT
+*Kali Fogel - RIITS
+*Kellen Shain - Noblis
+*Luke Urie - Austin Transportation Dept
+*Lynne Randolph - SWRI
+*Mahsa Ettefagh -Booz Allen Hamilton
+* Mark Mockett - USDOT Volpe Center
+*Marysa Myers - Uber ATG
+*Michelle Boucher - IBI Group
+*Neil Boudreau - MassDOT
+*Paula Okunieff - ICF
+*Pier Castonguay - Ver-Mac
+*Qassim Abdullah - Woolpert 
+*Rachel Ostroff - ICF
+*Ross Sheckler - iCone
+*Sabrina Mosher - SWRI
+*Skylar Knickerbocker - Iowa State
+*Tom Stidham - WA State DOT
+*Valerie Shuman - SCG
+*Weimin Huang - HERE
+*Wesley Alford - USDOT Volpe Center
+*Yang Cheng - Univ. Wisconsin-Madison, Traffic Ops and Safety Lab (TOPS)
 
-
-### **Presentation Slides can be accessed** [here]
 
 **Purpose and Intended Outcomes:**
 * Discuss prioritized list of issues, those tagged as: “v3 Candidate” & “Need Discussion”
