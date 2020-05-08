@@ -39,7 +39,7 @@ May 8, 2020
 
 **Notes:**
 
-Survey Draft: Review and Discussion
+**Survey Draft:** Review and Discussion
 - Since the Subgroup kick-off meeting, the co-chairs have put together a draft of the worker presence survey
 - An underlying assumption of the survey is that we want to capture real-time worker presence data. But we want to challenge that assumption, and learn from stakeholders who have their boots on the ground. 
 - The survey tries to minimize the number of free response questions because responses to those are difficult to analyze. We also aren’t probing every nook and cranny of the topics so as to not overwhelm respondents. If surveys are too long, then respondents will frequently abandon their response.
@@ -87,7 +87,7 @@ Survey Draft: Review and Discussion
 - Provide feedback by a week from today, please do that by Friday the 15th. Reply to the follow up email Mark sends out.
 
 
-Promotion
+**Promotion**
 - The co-chairs have already worked on a few channels to use to promote the survey:
     -	ATSSA: include in the FLASH newsletter
     -	CAT Coalition: presented to the Strategic Initiatives Working Group
@@ -106,14 +106,14 @@ Promotion
     - First responders and TIM organizations?
 
 
-Methodology:
+**Methodology:**
 - We expect to leave the survey open for four weeks to people can confer internally and complete it correctly. 
 - We want to make sure survey respondents are answering on behalf of their organization and
 - Goal is to collect information and write a white paper about where worker presence is going as an issue. 
 - There are some limitations based on the methodology we’re using and the outreach we have chosen to pursue. 
 
 
-Action Items and Next Steps:
+**Action Items and Next Steps:**
 - Hope is to complete survey and have results to present at the semi-annual meeting of the WZDWG on July 27th. We’ll review that overarching timeline
 - Provide comments on draft questions and validate survey design.
 - Pass along any other suggestions of networks to promote survey to
