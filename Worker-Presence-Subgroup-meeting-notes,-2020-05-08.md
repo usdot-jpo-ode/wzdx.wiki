@@ -1,5 +1,5 @@
 **Work Zone Data Working Group** 
-### Worker Presence Subgroup meeting #1
+### Worker Presence Subgroup meeting #2
 May 8, 2020
 
 **Attendees:** * denotes Subgroup co-chair
