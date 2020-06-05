@@ -1,42 +1,42 @@
 **Virtual Attendees**
 
-*  Michael Hanowsky (Woolpert)
- Sabrina Mosher (SwRI)
- Rachel Ostroff
- Adam Carreon ArizonaDOT
- jingwei xu
- Tom Stidham - WA DOT
- Rob Hoyler - TomTom
- Nisar Ahmed
- weimin huang (HERE)
- Mark Mockett
- kristin virshbo, castle rock associates
- Yang Cheng
- Craig Moore
- Rashmi Brewer, MnDOT CAV-X
- Erik Davis
- Erin Schoon - WisDOT
- Kali Fogel
- Michelle Boucher, IBI Group
- Marysa Myers - Uber ATG
- Sabrina Mosher (SwRI)
- Aaron Antrim
- Pier Castonguay (Ver-Mac)
- Hua Xiang - Maryland DOT
- Drew Clark (Kentucky)
- Kellen Shain (Noblis)
- Wesley Alford (USDOT Volpe Center)
- David Craig @ GM
- Chuck Felice (UDOT)
- Jacob Brady
- Polly Okunieff (ICF)
- David Rush
- Skylar Knickerbocker (Iowa State)
- Eric P Ricciardi
- Derald W Dudley (USDOT)
- Mahsa Ettefagh
- chris brookes MDOT
-Nate Deshmukh Towery, USDOT
+* Michael Hanowsky - Woolpert
+* Sabrina Mosher - SwRI
+* Rachel Ostroff - ICF
+* Adam Carreon - ArizonaDOT
+* Jingwei Xu - 
+* Tom Stidham - WA DOT
+* Rob Hoyler - TomTom
+* Nisar Ahmed - 
+* Weimin Huang - HERE
+* Mark Mockett
+* kristin virshbo, castle rock associates
+* Yang Cheng
+* Craig Moore - Seattle DOT
+* Rashmi Brewer - MnDOT CAV-X
+* Erik Davis
+* Erin Schoon - WisDOT
+* Kali Fogel
+* Michelle Boucher - IBI Group
+* Marysa Myers - Uber ATG
+* Sabrina Mosher - SwRI
+* Aaron Antrim - Trillium
+* Pier Castonguay -Ver-Mac
+* Hua Xiang - Maryland DOT
+* Drew Clark - Kentucky
+* Kellen Shain - Noblis
+* Wesley Alford - USDOT Volpe 
+* David Craig - GM
+* Chuck Felice - UDOT
+* Jacob Brady - IBI Group
+* Polly Okunieff -ICF
+* David Rush
+* Skylar Knickerbocker -Iowa State
+* Eric P Ricciardi - Booz Allen
+* Derald W Dudley - USDOT
+* Mahsa Ettefagh - Booz Allen
+* chris brookes - MDOT
+* Nate Deshmukh Towery, USDOT
 
 
 
