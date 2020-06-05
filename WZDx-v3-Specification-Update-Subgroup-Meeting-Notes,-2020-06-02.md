@@ -1,44 +1,43 @@
 **Virtual Attendees**
 
-* Aaron Antrim - Trillium 
-* Nate Deshmukh Towery - Volpe
-* Ariel Gold - USDOT
-* Carole Delion - MDOT SHA
-* Chris Brookes - MDOT
-* Chuck Felice - UDOT
-* Craig Moore - Seattle DOT
-* Dan Sprengeler - IOWA DOT
-* David Craig - GM
-* Deborah Curtis - USDOT
-* Derald W Dudley - USDOT/BTS
-* Eric Ricciardi - Booz Allen
-* Erin Schoon - WIDOT
-* Hua Xiang - Maryland DOT
-* Jacob Brady - IBI Group
-* Jianming Ma - TxDOT
-* Jim Williams - INRIX
-* jingwei xu - Texas DOT
-* Kali Fogel - RIITS
-* Kellen Shain - Noblis
-* Luke Urie - Austin Transportation Dept
-* Lynne Randolph - SWRI
-* Mahsa Ettefagh -Booz Allen Hamilton
-* Mark Mockett - USDOT Volpe Center
-* Marysa Myers - Uber ATG
-* Michelle Boucher - IBI Group
-* Neil Boudreau - MassDOT
-* Paula Okunieff - ICF
-* Pier Castonguay - Ver-Mac
-* Qassim Abdullah - Woolpert 
-* Rachel Ostroff - ICF
-* Ross Sheckler - iCone
-* Sabrina Mosher - SWRI
-* Skylar Knickerbocker - Iowa State
-* Tom Stidham - WA State DOT
-* Valerie Shuman - SCG
-* Weimin Huang - HERE
-* Wesley Alford - USDOT Volpe Center
-* Yang Cheng - Univ. Wisconsin-Madison, Traffic Ops and Safety Lab (TOPS)
+*  Michael Hanowsky (Woolpert)
+ Sabrina Mosher (SwRI)
+ Rachel Ostroff
+ Adam Carreon ArizonaDOT
+ jingwei xu
+ Tom Stidham - WA DOT
+ Rob Hoyler - TomTom
+ Nisar Ahmed
+ weimin huang (HERE)
+ Mark Mockett
+ kristin virshbo, castle rock associates
+ Yang Cheng
+ Craig Moore
+ Rashmi Brewer, MnDOT CAV-X
+ Erik Davis
+ Erin Schoon - WisDOT
+ Kali Fogel
+ Michelle Boucher, IBI Group
+ Marysa Myers - Uber ATG
+ Sabrina Mosher (SwRI)
+ Aaron Antrim
+ Pier Castonguay (Ver-Mac)
+ Hua Xiang - Maryland DOT
+ Drew Clark (Kentucky)
+ Kellen Shain (Noblis)
+ Wesley Alford (USDOT Volpe Center)
+ David Craig @ GM
+ Chuck Felice (UDOT)
+ Jacob Brady
+ Polly Okunieff (ICF)
+ David Rush
+ Skylar Knickerbocker (Iowa State)
+ Eric P Ricciardi
+ Derald W Dudley (USDOT)
+ Mahsa Ettefagh
+ chris brookes MDOT
+Nate Deshmukh Towery, USDOT
+
 
 
 **Purpose and Intended Outcomes:**
