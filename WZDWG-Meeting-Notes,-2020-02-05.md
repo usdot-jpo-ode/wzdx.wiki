@@ -1,154 +1,81 @@
 **Virtual Attendees**
 
-* Nate Deshmukh Towery (USDOT): Welcome! We will start at 1:01pm EDT. For audio, please dial-in by phone using the number above.
-
-Eric Ricciardi: Eric Ricciardi - Booz Allen Hamilton
-
-serge beaudry-Ver-Mac: Serge Beaudry-Ver-Mac
-
-Derald Dudley (USDOT-BTS & FGDC): Derald Dudley
-
-Kristin Virshbo: Kristin Virshbo, castle Rock Associates
-
-Mark Mockett (USDOT Volpe Center): Mark Mockett, USDOT Volpe Center
-
-Ariel Gold (USDOT): Ariel Gold - USDOT
-
-David Craig: Dave Craig with GM
-
-Ross Sheckler - iCone: Ross Sheckler - iCone
-
-Tony English (Neaera): Tony English Hello from Fort Collins CO
-
-Jacob Frye: Jacob Frye (Neaera)
-
-Armando Lopez: Armando Lopez - US Postal Service - Digital Business
-
-Pier Castonguay (Ver-Mac): Pier Castonguay - Ver-Mac
-
-Jacob Brady: Jacob Brady (IBI Group)
-
-Mahsa Ettefagh (Booz Allen Hamilton): Mahsa Ettefagh - Booz Allen Hamilton 
-
-Skylar Knickerbocker (Iowa State): Skylar Knickerbocker - Iowa State University
-
-Rachel Ostroff (ICF): Rachel Ostroff, ICF
-
-Justin Anderson (Noblis): Justin Anderson - Noblis
-
-Lauren Cordova: Lauren Cordova - Panasonic
-
-Polly Okunieff (ICF): Polly Okunieff (ICF)
-
-Chuck Felice (UDOT): Chuck Felice (UDOT)
-
-Ashley Nylen (CDOT): Ashley Nylen (CDOT)
-
-Carole Delion (MDOT SHA): Carole Delion, Maryland DOT SHA
-
-Erin Schoon: Erin Schoon WisDOT
-
-Phillip Bobitz: Phil Bobitz, FHWA Office of Safety
-
-Marysa Myers Uber ATG: Marysa Myers Uber ATG 
-
-Vince Garcia: Vince Garcia - Wyomng DOT
-
-Jim Williams (INRIX): Jim WIlliams - INRIX
-
-Kellen Shain (Noblis): Kellen Shain (Noblis)
-
-Jingwei Xu: Jingwei Xu - HERE 
-
-Erik Davis (TomTom): Erik Davis (TomTom)
-
-Shane Zumpf: Shane Zumpf (Trihydro)
-
-Jeremy Agulnek (HAAS Alert): Jeremy Agulnek - HAAS Alert
-
-Craig Moore: Craig Moore, Seattle DOT
-
-Joseph Kuenzi: Joseph Kuenzi (ODOT)
-
-Tony Leingang - WSDOT: Tony Leingang - WSDOT
-
-Alex Demisch (SFMTA): Alex Demisch, San Francisco MTA
-
-Paul Pisano (TRB & P. Pisano LLC): Paul Pisano (TRB & P. Pisano LLC)
-
-Luke Urie: Luke Urie - Austin Transportation Department 
-
-Sabrina Mosher (SwRI): Sabrina Mosher - Southwest Research Institute
-
-Charles Meyer CO DOT: Charles Meyer CO DOT
-
-Hua XIang - Maryland: Hua Xiang, Maryland DOT
-
-Katie Blizzard (Leidos): Katie Blizzard, Leidos
-
-Maaza (HI DOT): Maaza Mekuria, HI DOT
-
-Mikel @ Mapbox: Mikel Maron from Mapbox
-
-Tom Phillips: Tom Phillips, Q-Free
-
-Sudhakar Nallamothu: Sudhakar Nallamothu, Leidos
-
-Mariah Lynch (Castle Rock ITS): Mariah Lynch, Castle Rock ITS 
-
-Meredith Nelson - MDOT: Meredith Nelson - MI DOT
-
-Jianming Ma (TxDOT): Jianming Ma, Texas DOT
-
-Valerie Shuman - SCG for ICF: .
-
-Kenneth Steve: Kenneth Steve - BTS
-
-Wei Zhang: Wei Zhang from FHWA Office of Safety and Operations
-
-Carlos Alban (ITSA): Carlos Alban, ITS America
-
-Abdul Zineddin: Abdul Zineddin (FHWA, Safety)
-
-Kelly Wells, NCDOT: Kelly Wells, NCDOT
-
-Molly Behan (Volpe): Molly Behan (Volpe)
-
-Wesley Alford (USDOT Volpe Center): Wesley Alford USDOT Volpe Center
-
-Michael Hanowsky (Woolpert): Michael Hanowsky (Woolpert)
-
-Rashmi Brewer, MnDOT CAV-X: Rashmi Brewer, MnDOT
-
-Brian Simi - CADOT (Caltrans): Brian Simi (CADOT - Caltrans - Research)
-
-Daniel Sprengeler: Dan Sprengeler Iowa DOT
-
-Karina Ricks: Karina Ricks - Pittsburgh Mobility and Infrastructure
-
-Curtis Hay (GM): Curtis Hay, General Motors
-
-Sam Krassenstein (City of Detroit):  
-
-Kenneth Steve: Kenneth Steve - U.S. DOT
-
-Jonny Morris (Embark): Jonny Morris w/ Embark
-
-Steve Sill (US DOT ITS JPO): Steve Sill (US DOT)
-
-Mike Meeks: Mike Meeks Ohio DOT
-
-Yang Cheng: Yang Cheng - Univ. of Wisconsin-Madison
-
-Sinclair Stolle (Iowa DOT): Sinclair Stolle, Iowa DOT
-Faisal Saleem: Faisal Saleem, MCDOT
-Adam Arizona DOT: Adam Carreon Arizona DOT
-
-Dan Farley (PennDOT): Daniel Farley - PennDOT
-
-Drew Clark (KYTC): Drew Clark - Kentucky DOT
-
-Kali Fogel: RIITS
+* Nate Deshmukh Towery (USDOT)
+* Eric Ricciardi - Booz Allen Hamilton
+* Serge Beaudry-Ver-Mac
+* Derald Dudley (USDOT-BTS & FGDC)
+* Kristin Virshbo, castle Rock Associates
+* Mark Mockett, USDOT Volpe Center
+* Ariel Gold - USDOT
+* Dave Craig with GM
+* Ross Sheckler - iCone
+* Tony English (Neaera)
+* Jacob Frye (Neaera)
+* Armando Lopez - US Postal Service - Digital Business
+* Pier Castonguay - Ver-Mac
+* Jacob Brady (IBI Group)
+* Mahsa Ettefagh (Booz Allen Hamilton)
+* Skylar Knickerbocker - Iowa State University
+* Rachel Ostroff, ICF
+* Justin Anderson - Noblis
+* Lauren Cordova - Panasonic
+* Polly Okunieff (ICF)
+* Chuck Felice (UDOT)
+* Ashley Nylen (CDOT)
+* Carole Delion, Maryland DOT SHA
+* Erin Schoon WisDOT
+* Phil Bobitz, FHWA Office of Safety
+* Marysa Myers Uber ATG 
+* Vince Garcia - Wyomng DOT
+* Jim WIlliams - INRIX
+* Kellen Shain (Noblis)
+* Jingwei Xu - HERE 
+* Erik Davis (TomTom)
+* Shane Zumpf (Trihydro)
+* Jeremy Agulnek - HAAS Alert
+* Craig Moore, Seattle DOT
+* Joseph Kuenzi (ODOT)
+* Tony Leingang - WSDOT
+* Alex Demisch, San Francisco MTA
+* Paul Pisano (TRB & P. Pisano LLC)
+* Luke Urie - Austin Transportation Department 
+* Sabrina Mosher - Southwest Research Institute
+* Charles Meyer CO DOT
+* Hua Xiang, Maryland DOT
+* Katie Blizzard, Leidos
+* Maaza Mekuria, HI DOT
+* Mikel Maron from Mapbox
+* Tom Phillips, Q-Free
+* Sudhakar Nallamothu, Leidos
+* Mariah Lynch, Castle Rock ITS 
+* Meredith Nelson - MI DOT
+* Jianming Ma, Texas DOT
+* Valerie Shuman - SCG for ICF
+* Kenneth Steve - BTS
+* Wei Zhang from FHWA Office of Safety and Operations
+* Carlos Alban, ITS America
+* Abdul Zineddin (FHWA, Safety)
+* Kelly Wells, NCDOT
+* Molly Behan (Volpe) 
+* Wesley Alford USDOT Volpe Center
+* Michael Hanowsky (Woolpert)
+* Rashmi Brewer, MnDOT
+* Brian Simi (CADOT - Caltrans - Research)
+* Dan Sprengeler Iowa DOT
+* Karina Ricks - Pittsburgh Mobility and Infrastructure
+* Curtis Hay, General Motors
+* Sam Krassenstein (City of Detroit)
+* Kenneth Steve - U.S. DOT
+* Jonny Morris w/ Embark
+* Steve Sill (US DOT ITS JPO)
+* Mike Meeks Ohio DOT
+* Yang Cheng - Univ. of Wisconsin-Madison
+* Sinclair Stolle, Iowa DOT
+* Faisal Saleem: Faisal Saleem, MCDOT
+* Adam Arizona DOT: Adam Carreon Arizona DOT
+* Daniel Farley - PennDOT
+* Drew Clark - Kentucky DOT
+* Kali Fogel RIITS
 
 
 
