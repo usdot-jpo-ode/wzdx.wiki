@@ -77,6 +77,7 @@
 * Drew Clark - Kentucky DOT
 * Kali Fogel RIITS
 
+* Slides from this meeting are available [here](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/08/Semi-Annual-WZDWG-Meeting-8.5.2020.pdf)
 
 
 
