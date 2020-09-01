@@ -1,4 +1,4 @@
-Latest updates as of 02052020
+Latest updates as of 09012020
 ## **PURPOSE**
 The Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) Work Zone Data Working Group (WZDWG) extends the United States Road Specification (USRS) to accommodate work zones. The WZDWG defines explicit, comprehensive, and consistent definitions of the features, attributes, and vocabulary needed to model work zone activity data.
 ## **AUTHORITIES**
@@ -9,30 +9,30 @@ The WZDWG is accountable to and provides recommendations to the FGDC Transportat
 The Work Zone Data Working Group shall:
 1. Facilitate, promote, and develop a Work Zone Data Specification.
 2. Ensure the Work Zone Data Specification is scalable and accommodates multiple missions by employing object-oriented development strategies.
-3. Employ an agile development strategy, and observe market influences, to ensure relevant content.
-4. Use open development methods to foster community involvement and support.
-5. Engage a diverse membership from all levels of government and industry.
-6. Consider available resources and existing standards.
-7. Establish vendor and application-independent standards.
-8. Develop simple and easily adopted (accessible) standards.
-9. Encourage, facilitate, promote, and establish an independent and sustainable Work Zone Data governance organization.
-10. The Work Zone Data governance organization shall identify and promote the best practices for creating, publishing, consuming, mapping, and analyzing work zone activity data and the Work Zone Data Specification.
-11. The WZDWG shall model the adopted Work Zone Data Specification on the Road Event Extension of the United States Road Specification.
+3. Identify and promote best practices for creating, publishing, consuming, mapping, and analyzing work zone activity data and the Work Zone Data Specification.
+4. Model the Work Zone Data Specification on the Road Event Extension of the United States Road Specification.
+5. Employ an agile development strategy, and observe market influences, to ensure relevant content.
+6. Use open development methods to foster community involvement and support.
+7. Engage a diverse membership from all levels of government and industry.
+8. Consider available resources and existing standards.
+9. Establish vendor and application-independent standards.
+10. Develop simple and easily adopted (accessible) standards.
+11. Encourage, facilitate, promote, and establish an independent and sustainable Work Zone Data governance organization.
 
 ## **ACTIVITIES**
 Work Zone Data Working Group activities support the objectives presented above by:
 1. Electing chair(s) to help lead the WZDWG.
 2. Establishing WZDWG standard operating procedures.
-3. Investigating the best method of establishing an independent Work Zone Data governance organization. 
-    * Identifying similar governance structures for open specifications/standards;
-    * Understanding why they are successful;
-    * Authoring a strategic plan for establishing the Work Zone Data governance organization; 
-    * Authoring an implementation plan for establishing the Work Zone Data governance organization.
+3. Investigating an approach to establishing an independent Work Zone Data governance organization 
+    * Aspiring to have the specification managed by the deployment community in the long-term;
+    * Identifying appropriate ITS Standards Development Organizations (SDOs) – including the possibility of a coalition of several SDOs – to take ownership of the WZDWG in the future; 
+    * Authoring a strategic plan for establishing a Work Zone Data governance organization; 
+    * Authoring an implementation plan for establishing a Work Zone Data governance organization.
 4. Defining the features and attributes needed to model work zone events.
 5. Defining an explicit, comprehensive, and consistent vocabulary related to work zone activity data.
 6. Managing the FGDC standards adoption process.
 7. Publishing the Work Zone Data Specification as an extension of the United States Road Specification.
-8. Frequently reviewing and updating the Work Zone Data Specification to keep it relevant and useful.
+8. Frequently reviewing and updating the Work Zone Data Specification and related business rules to keep it relevant and useful.
 
 ## **MEMBERSHIP**
 The WZDWG is open to federal, state, local, tribal, academic, and private agencies, organizations, and institutions. Members are expected to be active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of work zone activity data within their community. Each member organization should designate one representative as their primary point of contact and inform the WZDWG Chair. 
@@ -46,9 +46,9 @@ The WZDWG Chair and Co-chairs may establish subgroups to accomplish the objectiv
 2. Meetings may be held virtually or in-person.
 3. Agenda items will be coordinated with other WZDWG members and will be available at least several days in advance of proposed meeting dates.
 4. This charter shall be reviewed and updated, as needed, on a regular basis.
-5. For minor activities that do not involve significant updates to the specification (e.g., determining meeting times), decisions shall be based on a simple majority (greater than 50% of members in agreement).
-6. For major activities such as the adoption of new changes to the specification, decisions shall be based on a supermajority (greater than 75% of members in agreement) with a minimum voting requirement of representation from 2 data producers and 2 data users. 
-7. WZDWG Chair and Co-chairs may approve minor changes (e.g., grammatical updates) to the specification and periodically implement these minor updates to the specification on GitHub without the requirement of member approval.
+5. For activities such as the adoption of new changes to the specification, decisions shall be based on a supermajority (greater than 75% of members in agreement) with a minimum voting requirement of representation from 4 data producers and 4 data users. 
+6. WZDWG Chair and Co-chairs may approve minor changes (e.g., grammatical updates) to the specification and periodically implement these minor updates to the specification on GitHub without the requirement of member voting and approval.
+7. Editing rights to the WZDWG GitHub repository will be granted to appropriate co-chairs at the beginning of each specification update cycle.
 8. Issues needing to be resolved will be referred promptly to the Transportation Subcommittee Chair for schedule and resolution.
 9. The WZDWG may establish additional rules and procedures for conducting WZDWG-related business.
 
