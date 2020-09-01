@@ -19,7 +19,7 @@ The Work Zone Data Working Group (WZDWG), established under the Federal Geograph
 ***
 ## **Work Zone Data Working Group Charter**
 
-*  [Charter-February 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
+*  [Charter-September 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 
 ***
 ## **v3 Specification Update Subgroup**
