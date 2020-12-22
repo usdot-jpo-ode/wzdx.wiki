@@ -44,6 +44,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 
 ***
 **Meetings**
+* 2020-12-18: WZDx Specification Update Subgroup Meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Meeting-%233,-2020-12-18), [recording](https://connectdot.connectsolutions.com/p82vwr9xkmr5/)
 * 2020-11-30: WZDx Specification Update Subgroup Meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Meeting-%232,-2020-11-30), [recording](https://connectdot.connectsolutions.com/p2mlns5c6f9a/)
 * 2020-11-19: WZDx Technical Assistance Subgroup Meeting #1 (kickoff): [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%231-(November-19,-2020)), [recording](https://connectdot.connectsolutions.com/pce16sylorzy/)
 * 2020-10-30: WZDx Specification Update Subgroup meeting #1 (kickoff): [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Kickoff-Meeting-Notes,-2020-10-30), [recording](https://connectdot.connectsolutions.com/pj2snqreo1up/)
