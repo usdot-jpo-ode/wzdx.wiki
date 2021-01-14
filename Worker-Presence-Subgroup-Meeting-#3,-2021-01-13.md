@@ -14,7 +14,7 @@ January 13, 2021
 * iCone - Ross Sheckler 
 * Panasonic - Lauren Cordova
 * Panasonic - Ryan Blake 
-* RIITS - Kali Fogel 
+* RIITS - Kali Fogel
 * Ver-Mac - Serge Beaudry 
 * USDOT Bureau of Transportation Statistics - Kenneth Steve 
 * USDOT Volpe Center - Molly Behan 
