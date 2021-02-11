@@ -44,7 +44,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 
 ***
 **Meetings**
-* 2021-02-04: WZDx Specification Update Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Updated---WZDx-Specification-Update-Subgroup-Meeting-%234,-2021-02-04), [recording](https://connectdot.connectsolutions.com/p0tig6bkxwj2/)
+* 2021-02-04: WZDx Specification Update Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Updated:-WZDx-Specification-Update-Subgroup-Meeting-%234,-2021-02-04), [recording](https://connectdot.connectsolutions.com/p0tig6bkxwj2/)
 * 2021-01-13: Worker Presence Subgroup Meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-Meeting-%233,-2021-01-13), [recording](https://connectdot.connectsolutions.com/pnya7i3o53aq/)
 * 2020-12-18: WZDx Specification Update Subgroup Meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Meeting-%233,-2020-12-18), [recording](https://connectdot.connectsolutions.com/p82vwr9xkmr5/)
 * 2020-11-30: WZDx Specification Update Subgroup Meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Meeting-%232,-2020-11-30), [recording](https://connectdot.connectsolutions.com/p2mlns5c6f9a/)
