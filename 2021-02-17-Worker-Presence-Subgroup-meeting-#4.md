@@ -40,9 +40,9 @@ February 17, 2021
 * Discussion
 
 ### Notes 
-Intro and agenda (Nate)  
+**Intro and agenda** (Nate)  
   
-Overview of original subgroup charter (Kristin Virshbo)  
+**Overview of original subgroup charter** (Kristin Virshbo)  
 * Goal: Be the lead steward in accelerating the inclusion of real time worker presence information in WZDx feeds
 * Why WP?
    * Improve worker safety
@@ -61,7 +61,7 @@ Overview of original subgroup charter (Kristin Virshbo)
    * Review and synthesize the results (done)
    * Make recommendations for WZDx spec changes (not done)
 
-Discussing future priorities (Serge Beaudry)
+**Discussing future priorities** (Serge Beaudry)
 * Elements from original charter to continue working on
    * Review more about how state/local jurisdictions define worker presence and align on common terminology
    * Engage with more data producers and users to better understand needs and capabilities to refine results from the survey
@@ -70,7 +70,7 @@ Discussing future priorities (Serge Beaudry)
    * Work with WZDx Demonstration Grant awardees that have a goal of providing worker presence information to understand their approach and needs for worker presence
    * Collaborate with FHWA’s “Put Work Zones on the Map” awareness campaign to help educate more work zone stakeholders about the importance of worker presence information
 
-Discussion
+**Discussion**
 * Prompts: 
    * Are these topics worth exploring?
    * Are these topics the right priority?
@@ -92,7 +92,7 @@ Discussion
 * Several demonstration grant awardees are happy to share their experiences implementing worker presence
 * Education and working with “Put Work Zones on the Map” campaign is a lower priority
 
-Next Steps
+**Next Steps**
 * WP co-chairs will present survey results to the semi-annual meeting in March
 * WZDWG will vote on re-chartering this subgroup
 
