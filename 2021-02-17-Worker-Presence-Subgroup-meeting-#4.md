@@ -1,6 +1,6 @@
 February 17, 2021
 
-**Attendees:**
+### Participants
 * Arizona DOT – Adam Carreon
 * Booz Allen – Mahsa Ettefagh
 * Castle Rock Associates – Kristin Virshbo*
@@ -29,17 +29,17 @@ February 17, 2021
 *Worker Presence Subgroup co-chair  
 **Work Zone Data Working Group co-chair
 
-**Purpose:**
+### Purpose
 * Review the purpose, scope, and activities of the Worker Presence Subgroup.
 * Discuss next steps for achieving the Subgroup's mission to advocate for publishing and using worker presence information in WZDx feeds.
 
-**Agenda:**
+### Agenda
 * Survey Report Update
 * Accomplishments & Retrospective
 * Future Priorities
 * Discussion
 
-**Notes:**  
+### Notes 
 Intro and agenda (Nate)  
   
 Overview of original subgroup charter (Kristin Virshbo)  
