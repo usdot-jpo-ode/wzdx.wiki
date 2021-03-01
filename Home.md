@@ -1,5 +1,9 @@
 # **Work Zone Data Working Group Collaboration**
+## Announcements
+* The Work Zone Data Working Group is holding its first meeting of 2021 on **March 16 from 11:00am-1:00pm EDT**. The purpose of this meeting is to update WZDWG members on the latest developments of the three chartered Subgroups (Specification Update Subgroup, Worker Presence Subgroup, and the Technical Assistance Subgroup) and new subgroups being proposed for the next specification development cycle, as well as updates on the Work Zone Data Exchange (WZDx) Demonstration Grants. If you would like to attend but have not received an invitation, please email [AVDX@dot.gov](mailto:AVDX@dot.gov).
 
+
+## About the WZDWG
 The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC), maintains the WZDx Specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. In Fall of 2020, the WZDWG released version 3.0 of the WZDx Specification based on the prioritized issues and new insights from the data producer and data consumer community. The past development cycle demarcated several milestones including the launch of two new additional WZDx Subgroups – the Technical Assistance and Worker Presence Subgroups – who worked in tandem with the Specification Update Subgroup to advance WZDx goals. 
 
 * See the USDOT landing page on the WZDx Specification and WZDWG on Transportation.gov [here](https://www.transportation.gov/av/data/wzdx).
