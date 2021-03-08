@@ -45,6 +45,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ## **Worker Presence Subgroup**
 
 * [Charter-March 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-Charter) 
+* [Worker Presence Survey Report-March 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/documents/Work_Zone_Data_Survey_Report_2021-03-08.pdf)
 
 ***
 **Meetings**
