@@ -1,6 +1,6 @@
 # **Work Zone Data Working Group Collaboration**
 ## Announcements
-* The Work Zone Data Working Group is holding its first meeting of 2021 on **March 16 from 11:00am-1:00pm EDT**. The purpose of this meeting is to update WZDWG members on the latest developments of the three chartered Subgroups (Specification Update Subgroup, Worker Presence Subgroup, and the Technical Assistance Subgroup) and new subgroups being proposed for the next specification development cycle, as well as updates on the Work Zone Data Exchange (WZDx) Demonstration Grants. If you would like to attend but have not received an invitation, please email [AVDX@dot.gov](mailto:AVDX@dot.gov).
+* The Work Zone Data Working Group held its first meeting of the year on March 16, 2021. The purpose of this meeting was to update WZDWG members on the latest developments of the three chartered Subgroups (Specification Update Subgroup, Worker Presence Subgroup, and the Technical Assistance Subgroup) and propose new subgroups for the next specification development cycle, as well as provide updates on the Work Zone Data Exchange (WZDx) Demonstration Grants. If you would like to review the proceedings from the meeting please see the [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16) and [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/). 
 
 
 ## About the WZDWG
