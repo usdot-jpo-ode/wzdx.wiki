@@ -291,3 +291,297 @@ work zone intrusions
     * Vis-a-vis traffic controls dependent on worker presence (e.g. speed limits in effect "when workers present")
     * Speed limits
     * Re: what workers are comfortable with for tracking, what about ITS cameras/sensors?
+
+
+**Update**
+* Final Voting results for version 3.1 proposed changes are listed below. All changes received minimum required votes. 
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Organization</b></th>
+    <th class="tg-yw4l"><b>POC Name</b></th>
+    <th class="tg-yw4l"><b>License PR</b></th>
+    <th class="tg-yw4l"><b>bbox PR</b></th>
+    <th class="tg-yw4l"><b>event id PR</b></th>
+    <th class="tg-yw4l"><b>lane type PR</b></th>
+    <th class="tg-yw4l"><b>total num lanes PR</b></th>
+    <th class="tg-yw4l"><b>road names PR</b></th>
+    <th class="tg-yw4l"><b>local access PR</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Wisconsin University</td>
+    <td class="tg-yw4l">Yang Cheng</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Maryland DOT State Highway Administration</td>
+    <td class="tg-yw4l">Hua Xiang</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">CeVe</td>
+    <td class="tg-yw4l">David Aylesworth</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Mapbox</td>
+    <td class="tg-yw4l">Mikel Maron</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">USDOT</td>
+    <td class="tg-yw4l">Derald Dudley</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Ver-Mac</td>
+    <td class="tg-yw4l">Serge Beaudry</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Castle Rock Associates</td>
+    <td class="tg-yw4l">Kristin Virshbo</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Telenav</td>
+    <td class="tg-yw4l">Daniel Pomian</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">MTC</td>
+    <td class="tg-yw4l">Nisar Ahmed</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">General Motors</td>
+    <td class="tg-yw4l">David Craig</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">City of Harrisburg</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Iowa State University</td>
+    <td class="tg-yw4l">Skylar Knickerbocker</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Seattle DOT</td>
+    <td class="tg-yw4l">Craig Moore</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">IBI Group</td>
+    <td class="tg-yw4l">Jacob Brady</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Colorado DOT</td>
+    <td class="tg-yw4l">Benjamin Acimovic</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Texas DOT</td>
+    <td class="tg-yw4l">Joe Hunt</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Penn DOT</td>
+    <td class="tg-yw4l">Daniel Farley</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">San Francisco Municipal Transportation Agency</td>
+    <td class="tg-yw4l">Muyi Zhou</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Iowa DOT</td>
+    <td class="tg-yw4l">Sinclair Stolle</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Trihydro Corporation</td>
+    <td class="tg-yw4l">Shane Zumpf</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">SWRI</td>
+    <td class="tg-yw4l">Sabrina Mosher</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">WSDOT</td>
+    <td class="tg-yw4l">Tony Leingang</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Utah DOT</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Panasonic</td>
+    <td class="tg-yw4l">Lauren Cordova</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Austin Transportation Department</td>
+    <td class="tg-yw4l">Luke Urie</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+ </table>
+
