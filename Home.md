@@ -30,7 +30,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ***
 ## **Work Zone Data Working Group Charter**
 
-*  [Charter-September 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
+*  [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 
 ***
 ## **Specification Update Subgroup**
