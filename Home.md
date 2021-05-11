@@ -46,8 +46,18 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 
 * [Charter-March 2020](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-Charter) 
 * [Worker Presence Survey Report-March 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/documents/Work_Zone_Data_Survey_Report_2021-03-08.pdf)
+***
+## **Specification Extension Subgroup**
+
+* [Charter-May 2021]
 
 ***
+## **Smart Work Zone Device Data Subgroup**
+
+* [Charter-May 2021]
+
+***
+
 **Meetings**
 * 2021-03-16: Work Zone Data Working Group (WZDWG) Semi-Annual Meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16), [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/)
 * 2021-02-17: Worker Presence Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/2021-02-17-Worker-Presence-Subgroup-meeting-%234), [recording](https://connectdot.connectsolutions.com/p6kg0z8jtcp4/)
