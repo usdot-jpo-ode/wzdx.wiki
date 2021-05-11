@@ -1,4 +1,4 @@
-Latest updates as of 09012020
+Latest updates as of 05112021
 ## **PURPOSE**
 The Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) Work Zone Data Working Group (WZDWG) extends the United States Road Specification (USRS) to accommodate work zones. The WZDWG defines explicit, comprehensive, and consistent definitions of the features, attributes, and vocabulary needed to model work zone activity data.
 ## **AUTHORITIES**
@@ -31,7 +31,7 @@ Work Zone Data Working Group activities support the objectives presented above b
 4. Defining the features and attributes needed to model work zone events.
 5. Defining an explicit, comprehensive, and consistent vocabulary related to work zone activity data.
 6. Managing the FGDC standards adoption process.
-7. Publishing the Work Zone Data Specification as an extension of the United States Road Specification.
+7. Publishing the Work Zone Data Specification.
 8. Frequently reviewing and updating the Work Zone Data Specification and related business rules to keep it relevant and useful.
 
 ## **MEMBERSHIP**
