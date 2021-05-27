@@ -59,6 +59,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ***
 
 **Meetings**
+* 2021-05-26: Worker Presence Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Worker-Presence-Subgroup-meeting,-2021-05-25)
 * 2021-03-16: Work Zone Data Working Group (WZDWG) Semi-Annual Meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16), [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/)
 * 2021-02-17: Worker Presence Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/2021-02-17-Worker-Presence-Subgroup-meeting-%234), [recording](https://connectdot.connectsolutions.com/p6kg0z8jtcp4/)
 * 2021-02-09: WZDx Technical Assistance Meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%232-(February-9,-2021)), [recording](https://connectdot.connectsolutions.com/pxdcthriueir/)
