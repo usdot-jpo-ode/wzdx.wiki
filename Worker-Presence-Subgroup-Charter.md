@@ -1,60 +1,39 @@
 ## **PURPOSE**
-The Transportation Subcommittee (TSC) Work Zone Data Working Group (WZDWG) Worker Presence Subgroup will be the lead steward in accelerating the inclusion of worker presence information in the WZDx specification, and supporting the publication and use of these data to improve worker safety, alert drivers to reduce speed, signal to an Automated Driving System (ADS) to transfer control to a human driver before entering a work zone, and other potential uses. This subgroup is open to all Work Zone Data Working Group (WZDWG) members.
+The Transportation Subcommittee (TSC) Work Zone Data Working Group (WZDWG) Worker Presence Subgroup is the lead steward in accelerating the inclusion of worker presence information in the WZDx specification, and supporting the publication and use of these data to improve worker safety, alert drivers to reduce speed, signal to an Automated Driving System (ADS) to transfer control to a human driver before entering a work zone, and other potential uses. This subgroup is open to all Work Zone Data Working Group (WZDWG) members.
 
 ## **AUTHORITIES**
 The Worker Presence Subgroup is chartered under the WZDWG, which itself is chartered under the FGDC Transportation Subcommittee.
 
 ## **SCOPE** 
-The Worker Presence Subgroup is accountable to and provides recommendations to the WZDWG, which provides leadership and direction in the use and development of the WZDx Specification. This subgroup’s focus is on helping the WZDWG (data producers and users) develop a shared understanding of the steps required to incorporate worker presence information into the WZDx specification, making it possible for roadway operators to produce and data users to consume worker presence information in a harmonized manner. The Subgroup will help members of the WZDWG align on a common definition of worker presence, identify best practices for producing this information while respecting privacy of workers and companies, and refine and prioritize the needs of data users. 
+The Worker Presence Subgroup is accountable to and provides recommendations to the WZDWG, which provides leadership and direction in the use and development of the WZDx Specification. This subgroup’s focus is on helping the WZDWG (data producers and users) develop a shared understanding of the steps required to incorporate worker presence information into the WZDx specification, making it possible for roadway operators to produce and data users to consume worker presence information in a harmonized manner. The Subgroup will help members of the WZDWG align on a common definition of worker presence, lead development of specification updates related to worker presence data, understand and prioritize the needs of data users, and identify best practices for producing this information while respecting privacy of workers and companies. 
 
 The scope of the Subgroup includes: 
 
-1. Reviewing current definitions of worker presence in existing standards and in a representative sample of state and local regulations, and recommending one or more approaches to aligning on a common definition of this term for purpose of inclusion in the WZDx specification;
+1. WZDx Specification Update
+   1. Review current definitions of worker presence in existing standards and in a small representative sample of state and local regulations (5-10 jurisdictions), and recommend one or more approaches to aligning on a common terminology for the WZDx specification;
+   2. Work with the Specification Update Subgroup and Smart Work Zone Subgroup on updates to the specification to capture real-time worker presence information in a way that is accessible for data producers and useful for data consumers;
+2. Stakeholder Engagement
+   1. Interview data producers and data users to better understand their capabilities and prioritize their need(s) for worker presence data, for consideration in updates to the WZDx specification; 
+   2. Work with the WZDx Demonstration Grant awardees that are considering including worker presence information in their feed(s) to understand how they implement them;
+3. Awareness and Education
+   1. Develop a one-pager to educate members of the WZDWG about worker presence information, including its importance for improving worker safety, the value of including it info in WZDx feeds, and barriers to broader availability of it;
+   2. Work with FHWA’s Put Work Zones on the Map campaign to educate other work zone stakeholders about worker presence, including:
+      1. The importance of alerting drivers about worker presence;
+      2. The need for work zone and worker presence information for Advance Driver Assistance Systems and Automated Driving Systems;
+      3. Improving awareness and understanding of worker presence tracking among work zone workers.
 
-2. Summarizing existing processes and technologies for collecting worker presence data in a representative sample of US and international jurisdictions, and advising members of the WZDWG on the maturity and availability of solutions to produce worker presence information; 
-
-3. Summarizing methods to identify both workers onsite in the work zone as well those parties, individuals, and vehicles in close proximity to the work zone (e.g., flaggers, uniformed police officers, pedestrians, etc.), and recommending approaches to including both in WZDx worker presence field(s);
-
-4. Working with data users to refine and prioritize their need(s) for worker presence data, for consideration in future updates to the WZDx specification; and
-
-5. Working with data producers and their suppliers / contractors to understand any privacy, ethical, competitive, and/or liability considerations and concerns around sharing worker presence information.
 
  
 ## **ACTIVITIES AND MILESTONES**
 
-**Activity / Milestone** (Expected Date)
- 
-**Subgroup Kickoff** (April 13, 2020)
-* Introduce co-chairs and establish roles and responsibilities 
-* Review subgroup scope and objectives and understand subgroup members’ capabilities 
-* Establish preferred collaboration environment (GitHub, Google Docs, etc.) for idea generation and future discussions	
-
-**Design and Deploy Data Producer Survey** (by May 8, 2020)
-* Define topics and questions to include in survey based on feedback from Subgroup members. Tentative topics:
-    - Current definitions of worker presence in state and local regulations
-    - Current methods of collecting worker presence data, and their respective strengths and weaknesses
-    - Privacy, ethical, and competitive concerns about sharing worker presence information
-* Engage survey design expert to refine survey questions and format
-* Collaborate with association partner to deploy and publicize survey among state and local IOOs
-
-**Engage Data Users about Needs** (by June 12, 2020)
-* Identify data users interested in real-time worker presence information based on previous stakeholder engagement
-* Interview data users about the need and value proposition of worker presence information
-
-**Review and Synthesize Stakeholder Inputs** (July 2020)
-* Review and synthesize survey from data producers and interview responses from data consumers 
-* Draft a summary slide deck presenting survey results of definitions of worker presence, current state of practice of capturing worker presence data 
-* Identify several possible next steps for requiring worker presence information in the WZDx specification
-
-**In-Person WZDWG Meeting** (July 27, 2020)
-* Present summary of survey and stakeholder outreach responses about current state of practice 
-* Pose discussion questions on next steps for making worker presence information required in future versions of WZDx specification 
-
-**Draft Report** (August 2020)
-* Prepare report based on feedback received from WZDWG and circulate for comment by WZDWG members 
-
-**Summary Report Completion** (September 2020)
-* Finalize report based on feedback received from WZDWG and publish the final report on WZDWG repository
+|**Activity / Milestone** | **Expected Date** |
+|-------------------------|-----------------| 
+| **Subgroup Kickoff** <br> • Re-introduce co-chairs and review subgroup purpose and scope. <br> • Introduce proposed activities and timeline for current development cycle | May 28, 2021 |
+| **Develop common terminology & update GitHub issue** <br> • Update the GitHub issue for WorkersPresent field with relevant takeaways from Worker Presence Survey results and proposed approach to modifying/supplementing WorkersPresent field. <br> • Review other specifications and standards for terminology and definitions related to worker presence. <br> • Develop possible terminology and definitions to include in a revision to the WZDx specification. <br> • Participate in Specification Update Subgroup meetings to advocate for and coordinate including a worker presence update in WZDx vNext.| June 25, 2021 |
+| **Document planned approaches to integrating worker presence** <br> • Identify WZDx Demonstration Grant awardees planning to integrate worker presence in their systems. <br> • Participate in interviews with jurisdictions planning to include worker presence information in their WZDx feed to learn about their process. | July 23, 2021 |
+| **Engage with prospective data users** <br> •	Identify prospective WZDx data users who have expressed interest in using worker presence data.  <br> •	Meet with data users to discuss worker presence information needs and barriers, such as data quality, WZDx feed updates interval, etc. | July 23, 2021 |
+| **Pull request for WorkersPresent field changes** <br> • Draft and finalize pull request to update/supplement WorkersPresent field to meet capabilities of data producers and needs of data consumers. <br> • Present proposed specification changes to the Specification Update Subgroup.  | August 19, 2021 |
+| **Develop one-pager encouraging adoption of WorkersPresent field** <br> • Document the importance for improving worker safety and the value of including worker presence info in WZDx feeds. <br> • Document strategies to overcome barriers to the publishing accurate and reliable worker presence information. <br> • Publish and share one-pager with the WZDWG and broader community.| September 24, 2021 |
 
 ## **CO-CHAIRS** 
 The WZDx Worker Presence Subgroup co-chairs shall be from organizations which are active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of data relevant to the mission of the WZDWG. The subgroup should have a minimum of two (2) and maximum of four (4) co-chairs that represent both data producers and users.
