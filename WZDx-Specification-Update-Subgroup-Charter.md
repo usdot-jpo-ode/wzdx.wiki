@@ -6,7 +6,7 @@ The WZDx Specification Update Subgroup is chartered under the WZDWG, which itsel
 The WZDx Specification Update Subgroup is accountable to and provides recommendations to the WZDWG, which provides leadership and direction in the use and development of the WZDx Specification. This subgroup works to advance the WZDx mission - fostering the interchange of data between work zone activity data publishers and users by defining explicit, comprehensive, and consistent definitions of the features, attributes, and vocabulary needed to effectively model work zone activity data. The subgroup’s focus is on iterative changes to the WZDx Specification that balances the needs of data producers and users to enable effective data exchange and use.
 
 The scope of the WZDx Specification Update Subgroup includes: 
-1) Reviewing version 3.0 of the WZDx Specification
+1) Reviewing version 3.1 of the WZDx Specification
 2) Identifying how the specification may be expanded/narrowed to better meet stakeholder needs
 3) Recommending specification changes to the broader WZDWG
 4) Grooming the backlog of potential, future changes
@@ -20,24 +20,21 @@ The subgroup will adapt and refine an iterative, open, and agile process in deve
 The Subgroup shall:
 1. Provide opportunities for WZDWG members (subgroup members are innately WZDWG members) to propose improvements to the specification.
 2. Review the current WZDx Specification and any comments made on the specification on GitHub or received via email from data producers/users.
-3. Recommend incremental changes to the current WZDx Specification that will better meet the
-current and future needs of the data producers/users of work zone activity data.
+3. Recommend incremental changes to the current WZDx Specification that will better meet the current and future needs of the data producers/users of work zone activity data.
 4. Groom the backlog of potential future changes and sources of technical input.
-5. Refine the WZDWG process for updating, testing, and publishing future versions of the WZDx
-Specification.
-6. Support open scalable standards that accommodate diverse mission needs for the creation,
-consumption, mapping, publication, and analysis of work zone event information.
+5. Refine the WZDWG process for updating, testing, and publishing future versions of the WZDx Specification.
+6. Support open scalable standards that accommodate diverse mission needs for the creation, consumption, mapping, publication, and analysis of work zone event information.
 
 ## **ACTIVITIES**
 Activity / Milestone | Target Date (Tentative)
 --- | ---
-| <ul><li>Introduce co-chairs and establish roles, responsibilities, and objectives for the subgroup</li><li>Review pull request (PR) creation and best practices on GitHub</li><li>Discuss object model changes to the specification</li><li>Perform backlog grooming and prioritization of potential changes (audit of current issues); creating new issues</li></ul> | October 29, 2020
-| <ul><li>Conduct a review of outstanding and new issues, examining their relation to existing standards</li><li>Gather co-chairs’ initial feedback on open issues and the prioritization criteria for creating PRs</li><li>_Deadline for new PRs is **December 15, 2020**_</li></ul> | November 19, 2020
-| <ul><li>Review draft PRs (as well as associated new business rules and standards from the Technical Assistance Subgroup)</li><li>Create a shortlist of new elements, interdependencies, and clarifications to add to the specification; agree on ownership for finalizing PRs</li><li>Update example feed based on the proposed WZDx Specification changes</li><li>_Deadline for final PRs & business rules is **January 20, 2021**_</li></ul> | December 18, 2020
-| <ul><li>Finalize all technical and editorial changes to WZDx Specification – comprehensive QA/QC of new changes including a review and comparison to the Work Zone Data Dictionary, as necessary</li><li>_Deadline for technical/editorial changes to the WZDx Specification with associated reference implementation and feed examples is **February 15, 2021**_</li></ul> | January 29, 2021
-| <ul><li>Review draft WZDWG presentation materials outlining the proposed changes to the specification</li><li>Coordinate WZDWG presentation with other WZDx Subgroups and manage any interdependencies in timelines</li><li>_Deadline for finalizing the WZDWG presentation is **March 15, 2021**_</li></ul> | February 26, 2021
-| <ul><li>Present proposed WZDx Specification changes to the WZDWG and initiate member voting timeline (10 business days)</li><li>_Coincides with the WZDWG semi-annual meeting, expected to be held around **March 30, 2021**_</li></ul> | March 30, 2021
-| <ul><li>Update GitHub references, perform final QA/QC of specification, craft specification release notes, perform issue/pull request backlog grooming, and craft other documentation, as necessary</li><li>_Deadline to prepare necessary release announcements and publish the next version of the WZDx Specification by **April of 2021**_</li></ul> | April 2021
+| <ul><li>Introduce co-chairs and establish roles, responsibilities, and objectives for the subgroup</li><li>Discuss lane level changes to the specification</li><li>Discuss recurring event changes to the specification</li><li>Perform backlog grooming and prioritization of potential changes (audit of current issues); creating new issues</li></ul> | October 29, 2020
+| <ul><li>Conduct a review of outstanding and new issues, examining their relation to existing standards</li><li>Gather co-chairs’ initial feedback on open issues and the prioritization criteria for creating PRs</li></ul> | June 24, 2021
+| <ul><li>Review draft PRs (as well as associated new business rules and standards from the Technical Assistance Subgroup)</li><li>Create a shortlist of new elements, interdependencies, and clarifications to add to the specification; agree on ownership for finalizing PRs</li><li>Update example feed based on the proposed WZDx Specification changes</li><li>Deadline for draft PRs is **July 29, 2021**</li><li>Deadline for final PRs & business rules is **August 19, 2021**</li></ul> | July 22, 2021
+| <ul><li>Finalize all technical and editorial changes to WZDx Specification – comprehensive QA/QC of new changes including a review and comparison to existing standards, as necessary</li><li>_Deadline for merging and finalizing new release branch is **October 28, 2021**_</li><li>_Deadline for technical/editorial changes to the WZDx Specification with associated reference implementation and feed examples is **September 16, 2021**_</li></ul> | August 26, 2021
+| <ul><li>Review draft WZDWG presentation materials outlining the proposed changes to the specification</li><li>Coordinate WZDWG presentation with other WZDx Subgroups and manage any interdependencies in timelines</li><li>_Deadline for finalizing the WZDWG presentation is **October 14, 2021**_</li></ul> | September 23, 2021
+| <ul><li>Present proposed WZDx Specification changes to the WZDWG and initiate member voting timeline (10 business days)</li><li>_Coincides with the WZDWG semi-annual meeting, expected to be held around **October 28, 2021**_</li></ul> | October 28, 2021
+| <ul><li>Update GitHub references, perform final QA/QC of specification, craft specification release notes, perform issue/pull request backlog grooming, and craft other documentation, as necessary</li><li>_Deadline to prepare necessary release announcements and publish the next version of the WZDx Specification by **November 2021**_</li></ul> | November 2021
 
 ## **CO-CHAIRS**
 The WZDx Specification Update Subgroup Co-Chairs shall be from organizations that are active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of data relevant to the mission of the WZDWG. The subgroup shall have a minimum of two (2) and a maximum of four (4) co-chairs that represent both data producers and users. Co-chairs will have administrative (“admin”) rights on the WZDx Specification GitHub repository in order to manage issue and pull request backlog grooming, as well as the general specification update process. 
