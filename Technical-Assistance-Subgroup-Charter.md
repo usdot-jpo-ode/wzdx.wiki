@@ -8,34 +8,43 @@ The Work Zone Data Exchange (WZDx) Technical Assistance Subgroup is chartered un
 The WZDx Technical Assistance Subgroup is accountable to and provides recommendations to the WZDWG, which provides leadership and direction in the use and development of the WZDx Specification. This subgroup’s focus is on helping WZDWG members (data producers and users) identify their implementation pain points, and share best practices for addressing those pain points, to lower the barriers to WZDx adoption. The Subgroup will prioritize scalable technical assistance activities and resources that benefit the broader WZDWG membership. 
 
 The scope of the Subgroup includes:
-### 1. Documenting Early Adopters
-* Capture the step-by-step details on how one to three WZDx producers implemented the WZDx specification, from interpreting the current version of the specification to maintaining an active data feed and to highlighting business processes and technical decisions. 
-* Publish this information in a form factor that will help other WZDx producers with their implementation, and serve as a template for capturing the experience of future data producers and/or users. 
+### 1. Facilitate Institutional Buy-In
+* Collect feedback from WZDWG members on what has been helpful to gain institutional buy-in and determine what additional materials could be useful.
+* Develop a document (e.g., one-pager, PowerPoint, webpage, video, etc.) which describes the impact and importance of WZDx to allow organizations to gain leadership buy-in. 
+### 2. Support Technical Implementation of the WZDx Specification 
+* Identify challenge areas such as data collection, translation, or aggregation that could benefit from the development of a tool. Work with the community to develop and share such a tool.
+* Evaluate different mechanisms for sharing WZDx data (e.g., clearinghouse or registry) and make suggestions to the larger WZDWG.
 
-### 2. Cultivating Shared Understanding
-* Establish, moderate, and participate in a forum for WZDWG members to share and prioritize implementation questions and answers. 
-* Create a prioritized backlog of potential technical assistance activities for the WZDWG or others to address in the future, and advise the WZDWG on recommended actions. 
-* Identify, document, and justify any variations between WZDx and other similar standardization efforts (V2X, SAE J2945/4).
+### 3. Support Grant Awardees
+* Host meetings for active WZDx adopters, including the cohort of grant awardees, to maximize knowledge sharing and identify challenge areas.
 
-### 3. Support Specification Update Subgroup
-* Work collaboratively with the Specification Update Subgroup to identify and develop business rules for publication alongside specification updates.
- 
+### 4. Cultivate Shared Understanding 
+* Work collaboratively with the Specification Update Subgroup to identify and develop business rules for publication with specification updates.
+* Identify, document, and justify any variations between WZDx and other similar standardization efforts (TMDD, V2X, SAE J2945/4).
+* Coordinate efforts with the Smart Work Zone Devices Subgroup, which is considering developing V2X standards.
+
+
 ## ACTIVITIES AND MILESTONES
 Activity / Milestone (Expected Date) 
-### Document  WZDx Early Adopter Experiences 
-(Nov. 20, 2020)
-* Conduct initial interviews with early adopters to create a draft implementation use case for 1-3 data producers
+### Create a Document to Facilitate Institutional Buy-In
+(June 2021)
+* The subgroup has received significant feedback on the need for a document to assist with institutional buy-in. The document could include process diagrams, descriptions of use-cases, and expected benefits from implementing the specification. 
  
-### Draft Implementation Use Cases and Facilitate Technical Assistance Forum 
-(Dec. 18, 2020)
-* Work with early adopters to refine and populate their implementation use cases with more details, using the target format, then send to subgroup members for feedback 
- 
-### Publish Implementation Use Cases 
-(January 31, 2020)
-* Finalize implementation Use Cases, send to the full WZDWG for review then publication
-* Create a template for future data producers to document their implementation experiences
-* Present the subgroup’s products and recommended next steps to WZDWG 
-* Update the use cases based on feedback received from WZDWG and publish the final use cases on WZDWG repository 
+### Support Early Adopters 
+(June 2021 and ongoing)
+* Host a series of meetings for active WZDx adopters, including the cohort of grant awardees, to share resources, facilitate knowledge sharing, and identify challenge areas.
+
+### Tool Development
+(August 2021)
+* Identify challenge areas such as data collection, translation, or aggregation that could benefit from a tool. Work with the community to develop such a tool. 
+
+### Business Rules
+(September 2021)
+* Work collaboratively with the Specification Update Subgroup to identify and develop business rules for publication alongside specification updates. 
+
+### Monitor Adjacent Standards Activities
+(Ongoing)
+* Identify and monitor specifications that overlap with WZDx activities to facilitate cohesive development. 
  
 ## CO-CHAIRS 
 The WZDx Technical Assistance Subgroup co-chairs shall be from organizations which are active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of data relevant to the mission of the WZDWG. The subgroup should have a minimum of two (2) and maximum of four (4) co-chairs that represent both data producers and users.
