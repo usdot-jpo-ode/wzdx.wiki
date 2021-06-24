@@ -48,17 +48,18 @@ The WZDx Specification Extension Subgroup co-chairs shall be from organizations 
 
 
 ## **COORDINATION RESPONSIBILITIES**
-The subgroup will employ the tools best suited to meet its responsibilities, e.g., the use of teleconferences, GitHub, web meetings, and the like. Subgroup co-chairs will coordinate activities with other WZDx Subgroups, the larger WZDWG, the FGDC Coordination Group, and other appropriate parties that are necessary to accomplish key activities, effectively growing the geospatial community.
+The subgroup will employ the tools best suited to meet its responsibilities, e.g., the use of teleconferences, GitHub, and web meetings. Subgroup co-chairs will coordinate working group activities with other WZDx Subgroups, the larger WZDWG, the FGDC Coordination Group, and other appropriate parties that are necessary to accomplish key activities, effectively growing the geospatial community.
 
 ## **REPORTS**
-The subgroup shall develop an annual summary of goals, planned activities, and accomplishments that shall be presented to the WZDWG Co-Chairs.
+The subgroup shall develop an annual summary of accomplishments and planned activities which shall be presented to the co-chairs of the WZDWG.
 
-The WZDWG Co-Chairs may request that the subgroup prepare special reports, white papers, technical papers, briefings, and other form factors to address pertinent issues, cross-cutting activities, and/or urgent matters consistent with larger FGDC community needs. These requests may come from one or several FGDC offices - the Office of the Secretariat, Coordination Group, or Member Agencies. The WZDx Smart Work Zone Subgroup, through the WZDWG Chair, will submit content for the FGDC Annual Report each year, as requested by the FGDC Secretariat.
+The WZDWG co-chairs may request that the subgroup prepare special reports, white papers, technical papers, briefings and the like to address pertinent issues, crosscutting activities, and/or urgent matters consistent with larger FGDC community needs. These requests may come from one or several FGDC offices - the Office of the Secretariat, Coordination Group, or Member Agencies. This subgroup, through the WZDWG co-chairs, will submit content for the FGDC Annual Report each year as requested by the FGDC Secretariat.
 
-The subgroup shall publish information about its activities on the WZDx GitHub wiki page (https://github.com/usdot-jpo-ode/jpo-wzdx/wiki). References may need to be established between independent sites, the FGDC Transportation Subcommittee site, and the GitHub repository.
+The subgroup shall publish information about its activities on the WZDx Specification GitHub wiki page (https://github.com/usdot-jpo-ode/jpo-wzdx/wiki). References may need to be established between independent sites and the FGDC Transportation Subcommittee site.
 
 
 ## **APPROVALS**
-This Charter will remain in effect until amended, replaced, or terminated by the WZDWG Chair, the Transportation Subcommittee Chair, the FGDC Steering Committee, or the FGDC Coordination Group.
+This charter will remain in effect for a maximum of twelve (12) months, or until amended, replaced, or terminated by the WZDWG co-chairs, the Transportation Subcommittee Chair, the FGDC Steering Committee, or the FGDC Coordination Group.
 
-This charter shall be posted on the GeoPlatform Communities web site at https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/ as well as on the Work Zone Data Exchange GitHub wiki page - https://github.com/usdot-jpo-ode/jpo-wzdx/wiki.
+This charter shall be posted on the GeoPlatform Communities web site at https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/ as well as the Work Zone Data Exchange GitHub wiki page (https://github.com/usdot-jpo-ode/jpo-wzdx/wiki).
+
