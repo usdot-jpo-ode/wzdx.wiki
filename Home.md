@@ -49,7 +49,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ***
 ## **Specification Extension Subgroup**
 
-* [Charter-May 2021]
+* [Charter-June 2021](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Extension-Subgroup-Charter)
 
 ***
 ## **Smart Work Zone Device Data Subgroup**
