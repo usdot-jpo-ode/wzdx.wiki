@@ -102,49 +102,68 @@ Russ Holt: Probably makes sense to focus on the "basic" traffic control data fir
 
 ## Attendees
 * State of Colorado – Benjamin Acimovic*
-Haas Alert – Jeremy Agulnek
-Navjoy – Ethan Alexander
-CeVe – David Aylesworth
-Ver-Mac – Todd Foster*
-WSDOT – Justin Belk
-South Dakota DOT – Christina Bennett
-Colorado DOT – Manjari Bhat
-Panasonic Corporation of North America – Ryan Blake
-IBI Group – Jacob Brady
-IBI Group – Michelle Boucher
-Massachusetts Department of Transportation – Neil Boudreau*
-IowaDOT – Clayton Burke
-Arizona DOT – Adam Carreon
-Navjoy, Inc. – Vinod Chandran
-University of Wisconsin – Yang Cheng
-ATSSA – Donna Clark
-DKS Associates – Alan Clelland
-The Sanborn Map Company, Inc. – John Copple
-Neaera Consulting – Tony English
-Utah Department of Transportation – Chuck Felice
-Delaware DOT – James Graham
-WSDOT – Steve Haapala
-Woolpert – Michael Hanowsky
-Navjoy, Inc. – Justin Healey
-Navjoy, Inc. – Marc Russell
-Ohio DOT – Nicholas Hegemier
-QLynx Technologies – Devorah Henderson
-Open Mobility Foundation - Jascha Franklin-Hodge
-Rhode Island DOT – Russell Holt
-HERE technologies – Weimin Huang
-TomTom – Robert Hoyler
-Paul Jodoin - FHWA
-Iowa State University – Skylar Knickerbocker
-Washington State DOT – Toy Leingang
-TxDOT – Jianming Ma
-Ohio DOT – Michael Meeks
-Hawaii DOT – Maaza Mekuria
-Ohio DOT – Chad Mann
-Minnesota Department of Transportation – Michelle Moser
-Minnesota Department of Transportation – Mildford (Ted) Ulven
-Minnesota Department of Transportation – Catherine Huebsch
-Michigan Department of Transportation – Meredith Nelson
-Illinois DOT – Alec Paoni
-PA Turnpike – Christopher Parker
-Tennessee DOT – Jason Qucksall
-Virginia DOT – David Rush
+* Haas Alert – Jeremy Agulnek
+* Navjoy – Ethan Alexander
+* CeVe – David Aylesworth
+* Ver-Mac – Todd Foster*
+* WSDOT – Justin Belk
+* South Dakota DOT – Christina Bennett
+* Colorado DOT – Manjari Bhat
+* Panasonic Corporation of North America – Ryan Blake
+* IBI Group – Jacob Brady
+* IBI Group – Michelle Boucher
+* Massachusetts Department of Transportation – Neil Boudreau*
+* IowaDOT – Clayton Burke
+* Arizona DOT – Adam Carreon
+* Navjoy, Inc. – Vinod Chandran
+* University of Wisconsin – Yang Cheng
+* ATSSA – Donna Clark
+* DKS Associates – Alan Clelland
+* The Sanborn Map Company, Inc. – John Copple
+* Neaera Consulting – Tony English
+* Utah Department of Transportation – Chuck Felice
+* Delaware DOT – James Graham
+* WSDOT – Steve Haapala
+* Woolpert – Michael Hanowsky
+* Navjoy, Inc. – Justin Healey
+* Navjoy, Inc. – Marc Russell
+* Ohio DOT – Nicholas Hegemier
+* QLynx Technologies – Devorah Henderson
+* Open Mobility Foundation - Jascha Franklin-Hodge
+* Rhode Island DOT – Russell Holt
+* HERE technologies – Weimin Huang
+* TomTom – Robert Hoyler
+* Paul Jodoin - FHWA
+* Iowa State University – Skylar Knickerbocker
+* Washington State DOT – Toy Leingang
+* TxDOT – Jianming Ma
+* Ohio DOT – Michael Meeks
+* Hawaii DOT – Maaza Mekuria
+* Ohio DOT – Chad Mann
+* Minnesota Department of Transportation – Michelle Moser
+* Minnesota Department of Transportation – Mildford (Ted) Ulven* 
+* Minnesota Department of Transportation – Catherine Huebsch
+* Michigan Department of Transportation – Meredith Nelson
+* Illinois DOT – Alec Paoni
+* PA Turnpike – Christopher Parker
+* Tennessee DOT – Jason Qucksall
+* Virginia DOT – David Rush
+* Kyra Solutions – Satyam Patel
+* iCone Products LLC – Ross Sheckler
+* Wisconsin DOT – Erin Schwark
+* Iowa DOT – Dan Sprengeler
+* Iowa DOT – Sinclair Stolle
+* Illinois DOT - Peter Stresino
+* Hillsborough County – William Twaite
+* Austin Transportation Department – Luke Urie
+* Castle Rock ITS – Kristin Virshbo
+* North Carolina Department of Transportation – Kelly Wells
+* Tx DOT – Beverly West
+* Inrix – Jim Williams
+* Maryland DOT – Hua Xiang
+* TxDOT – Reyna Zeke
+* Volpe – Molly Behan
+* Volpe – Hadrian Merced Hernandez
+* Volpe – Nate Deshmuckh-Towery
+* Volpe – Mark Mockett
+* Booz Allen Hamilton – Mahsa Ettefagh
