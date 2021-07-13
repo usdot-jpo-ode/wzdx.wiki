@@ -4,7 +4,7 @@
 
 
 ## About the WZDWG
-The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC), maintains the WZDx Specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. In Fall of 2020, the WZDWG released version 3.0 of the WZDx Specification based on the prioritized issues and new insights from the data producer and data consumer community. The past development cycle demarcated several milestones including the launch of two new additional WZDx Subgroups – the Technical Assistance and Worker Presence Subgroups – who worked in tandem with the Specification Update Subgroup to advance WZDx goals. 
+The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC), maintains the WZDx Specification with the goal of publishing incremental updates to refine the features, attributes, and vocabulary needed to model work zone activity data. In Spring of 2021, the WZDWG released version 3.1 of the WZDx Specification based on the prioritized issues and new insights from the data producer and data consumer community. The past development cycle demarcated several milestones including the launch of two new additional WZDx Subgroups – the Smart Work Zone Device and Specification Extension Subgroups – who worked in tandem with the Specification Update, Technical Assistance, and Worker Presence Subgroups to advance WZDx goals. 
 
 * See the USDOT landing page on the WZDx Specification and WZDWG on Transportation.gov [here](https://www.transportation.gov/av/data/wzdx).
 
