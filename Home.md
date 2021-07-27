@@ -40,36 +40,37 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ## **Specification Update Subgroup**
 
 * [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Charter) 
+* 2021-06-30: WZDx Specification Update Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2021-06-30-Specification-Update-Subgroup-meeting), [recording](https://public.huddle.com/b/eojJMY/index.html)
+* 2021-05-27: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Update-Subgroup-meeting-05-27-2021), [recording](https://public.huddle.com/b/zYLzrj/index.html)
 
 ***
 ## **Technical Assistance Subgroup**
 
 * [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Technical-Assistance-Subgroup-Charter) 
+* 2021-06-03: WZDx Technical Assistance Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%231-(June-3,-2021)), [recording](https://public.huddle.com/b/KwMRkp/index.html), [slides](https://public.huddle.com/b/ZGRgvj/index.html
+)
+
 ***
 ## **Worker Presence Subgroup**
 
 * [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-Charter) 
 * [Worker Presence Survey Report-March 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/documents/Work_Zone_Data_Survey_Report_2021-03-08.pdf)
+* 2021-05-26: Worker Presence Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Worker-Presence-Subgroup-meeting,-2021-05-25), [slides](https://public.huddle.com/b/wnBnMe/index.html)
 ***
 ## **Specification Extension Subgroup**
 
 * [Charter-June 2021](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Extension-Subgroup-Charter)
+* 2021-06-22: WZDx Specification Extension Subgroup Meeting: [minutes], [recording](https://web.microsoftstream.com/video/8697cedf-9fad-43f7-a0f9-585fcc4ea8d6)
 
 ***
 ## **Smart Work Zone Device Data Subgroup**
 
 * [Charter-June 2021](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Charter)
+* 2021-06-14: WZDx Smart Work Zone Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Meeting-%231), [recording](https://web.microsoftstream.com/video/10c2c570-8dd5-46b2-a658-f7caaa50609a)
 
 ***
 
-## **Meetings**
-* 2021-06-30: WZDx Specification Update Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2021-06-30-Specification-Update-Subgroup-meeting), [recording](https://public.huddle.com/b/eojJMY/index.html)
-* 2021-06-22: WZDx Specification Extension Subgroup Meeting: [minutes], [recording](https://web.microsoftstream.com/video/8697cedf-9fad-43f7-a0f9-585fcc4ea8d6)
-* 2021-06-14: WZDx Smart Work Zone Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Meeting-%231), [recording](https://web.microsoftstream.com/video/10c2c570-8dd5-46b2-a658-f7caaa50609a)
-* 2021-06-03: WZDx Technical Assistance Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%231-(June-3,-2021)), [recording](https://public.huddle.com/b/KwMRkp/index.html), [slides](https://public.huddle.com/b/ZGRgvj/index.html
-)
-* 2021-05-27: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Update-Subgroup-meeting-05-27-2021), [recording](https://public.huddle.com/b/zYLzrj/index.html)
-* 2021-05-26: Worker Presence Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Worker-Presence-Subgroup-meeting,-2021-05-25), [slides](https://public.huddle.com/b/wnBnMe/index.html)
+## **Archived Meeting Notes from Previous Development Cycles**
 
 * 2021-02-17: Worker Presence Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/2021-02-17-Worker-Presence-Subgroup-meeting-%234), [recording](https://connectdot.connectsolutions.com/p6kg0z8jtcp4/)
 * 2021-02-09: WZDx Technical Assistance Meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%232-(February-9,-2021)), [recording](https://connectdot.connectsolutions.com/pxdcthriueir/)
