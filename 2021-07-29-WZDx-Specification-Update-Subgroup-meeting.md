@@ -28,7 +28,7 @@ Discussion:
 
 #### #175 – Deprecate `lane_number`
 * Resolves issue #153.
-* Marks the lane_number property on the RoadEvent object as deprecated. This was discussed during the last cycle but didn’t make it into v3.1
+* Marks the `lane_number` property on the RoadEvent object as deprecated. This was discussed during the last cycle but didn’t make it into v3.1
 
 #### #176 – Remove previously deprecated values
 * Not connected to an issue
@@ -63,7 +63,7 @@ Discussion:
 * Opposition to dropping exit lane?
     * Neil: Massachusetts would use exit lane to represent an auxillary lane (exit-only or an entrance lane after it's been added). Ramp is after the gore point
     * Jianming: +1 to Neil's comment. Ramps and lanes are different. 
-    * Skylar: we also use entrance lane in iowa but that's not in the spec - could we add that?
+    * Skylar: We also use entrance lane in Iowa but that's not in the spec - could we add that?
     * Neil: Point about NH having a high-speed interchange
 * General or normal?
     * Jeremy: I like general
@@ -71,7 +71,7 @@ Discussion:
 * Turning lanes would also be removed from lane types
 * Reasons for limiting options?
     * Kali: The National ITS Architecture has the ability to add localized definitions. Is there a reason we're being so specific? In SoCal we call it SigAlerts and may have localized names that we use. Why not include that in WZDx?
-    * Jacob: the specification should define a set of types and how they are used, and convert to WZDx for the purpose of dissemination
+    * Jacob: The specification should define a set of types and how they are used, and convert to WZDx for the purpose of dissemination
     * Eli: We can find a way to conform to this using other tools, this is about code for navigation providers and the standard can make them more interchangeable rather than focusing on vocabulary.
 * Inclusion of sidewalk and bike lanes
     * Dave: A large amount of our consumers are mapping companies, which give directions for walking and biking as well. If we're closing off lanes and can also report that we're closing sidewalks or bike lanes, then we should because that's important to them. We don't want to imply that cars can drive on sidewalks, but if a road is torn up and a bike lane is torn up, then we should annotate that.
@@ -104,12 +104,12 @@ Discussion:
 #### #125 Mobile work zones
 * Co-chairs haven’t moved this issue forward much, but there are a few potential solutions:
 * Add Boolean to RoadEvent indicate mobile work zone? 
-* Add business rules about updating location and using update_date?
+* Add business rules about updating location and using `update_date`?
 * Issue overlaps with SWZ Subgroup – likely to hold a follow on meeting to get into this issue with both groups members
 
 #### #184 Requiring `update_date` property
-* Currently update_date is required on the feed-level RoadEventFeedInfo but optional on both the RoadEventDataSource and RoadEvent.
-* Feed-level update_date doesn’t provide enough info to know whether RoadEvent info has been recently updated or confirmed.
+* Currently `update_date` is required on the feed-level RoadEventFeedInfo but optional on both the RoadEventDataSource and RoadEvent.
+* Feed-level `update_date` doesn’t provide enough info to know whether RoadEvent info has been recently updated or confirmed.
 * At a recent co-chairs meeting, the co-chairs realized it’s necessary to define when producers should to use this field. It’s unclear if the date should be when the information was last updated, when the feed was accessed, etc
 * Probably can't be in the next release
 
@@ -118,6 +118,8 @@ Next meeting tentatively scheduled for **Thursday, August 19, 2021**
 Action items before next meeting:
 1.	Participate in discussion on issues and pull requests on GitHub related to the WZDx Specification and add suggested  updates, comments, and any other feedback
 2.	Contribute to resolving issues by creating pull requests
+
+**The current deadline for finalizing pull requests for v4.0 is August 19, 2021.**
 
 ## Participants
 Name | Organization
