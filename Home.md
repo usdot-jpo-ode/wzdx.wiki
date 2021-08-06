@@ -68,7 +68,9 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ## **Smart Work Zone Device Data Subgroup**
 
 * [Charter-June 2021](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Charter)
+* 2021-07-19: WZDx Smart Work Zone Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Meeting-%232), [recording](https://web.microsoftstream.com/video/a8a0de03-700f-4e82-95cb-d9e13d39c435)
 * 2021-06-14: WZDx Smart Work Zone Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Meeting-%231), [recording](https://web.microsoftstream.com/video/10c2c570-8dd5-46b2-a658-f7caaa50609a)
+
 
 ***
 
