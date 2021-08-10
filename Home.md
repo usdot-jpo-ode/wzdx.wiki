@@ -30,7 +30,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 ***
 ## **Work Zone Data Working Group**
 
-* 2021-08-04: WZDWG Open Governance Conversation: minutes, slides
+* 2021-08-04: WZDWG Open Governance Conversation: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Open-Governance-Conversation), slides
 *  [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 * 2021-03-16: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16), [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/)
 * 2020-08-05: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2020-08-05), [recording](https://connectdot.connectsolutions.com/pyxzeruqvnsm/)
