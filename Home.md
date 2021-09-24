@@ -17,7 +17,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 * If you like to join WZDWG or any of its subgroups, please send an email to [avdx@dot.gov](avdx@dot.gov)
 
 ***
-## **Work Zone Data Specification**
+## **Work Zone Data Specification Releases**
 *  [v3.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2021/05/Work_Zone_Data-Exchange_v3.1_Reference_Document.pdf)
 *  [v3.0 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/09/Work_Zone_Data-Exchange_v3.0_Reference_Document.pdf)
    * [v3.0 release webinar recording](http://itsa.adobeconnect.com/pj74s8ucfxkc/)
