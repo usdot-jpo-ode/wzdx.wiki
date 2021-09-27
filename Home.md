@@ -33,10 +33,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 * 2021-08-04: WZDWG Open Governance Conversation: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Open-Governance-Conversation), [slides](https://public.huddle.com/b/OPpkpJ/index.html)
 *  [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 * 2021-03-16: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16), [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/)
-* 2020-08-05: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2020-08-05), [recording](https://connectdot.connectsolutions.com/pyxzeruqvnsm/)
-* 2020-02-05: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2020-02-05), [recording](https://connectdot.connectsolutions.com/ph8rvc1ffqnq/)
-* 2019-12-12: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2019-12-12), [recording](https://connectdot.connectsolutions.com/ps5uzwe0nq2k/)
-* 2019-07-25: WZDWG kick-off meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Meeting-Notes,-2019-07-25), [recording](https://urldefense.proofpoint.com/v2/url?u=https-3A__connectdot.connectsolutions.com_pa8vqh8nly8k_-3FOWASP-5FCSRFTOKEN-3D230f0d00af60021031b95d59345f0db0ebf3aff06707dd76c4b82a4a3a0de7ad&d=DwMFAg&c=f4NRRID3zFYDyClb0wZXwA&r=jzgBGeFBRkw2ubj17vku5rDOpWAuMVIdxZL3_ndppV0&m=th8PLzCP7SYBbMdXlxYq9OnVXdU9GVNTWLUqtjnuniU&s=ngQAU3-iFJaPHkx2b0whpSqkbwUb9MMZO6Xlw4YEv0c&e=)
+
 ***
 ## **Specification Update Subgroup**
 
