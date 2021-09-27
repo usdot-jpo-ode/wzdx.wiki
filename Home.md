@@ -18,13 +18,16 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 
 ***
 ## **Work Zone Data Specification Releases**
-*  [v3.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2021/05/Work_Zone_Data-Exchange_v3.1_Reference_Document.pdf)
-*  [v3.0 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/09/Work_Zone_Data-Exchange_v3.0_Reference_Document.pdf)
-   * [v3.0 release webinar recording](http://itsa.adobeconnect.com/pj74s8ucfxkc/)
-   * [v3.0 release webinar slides](https://www.transportation.gov/policy-initiatives/automated-vehicles/fgdcs-work-zone-data-exchange-wzdx)
-*  [v2 spec](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/full-spec.md)
-*  [v2 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/02/Work_Zone_Data_Exchange_v2_Specification.pdf) 
-*  [v1.1 spec pdf](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Data-Specification-1.1-FINAL.pdf)
+
+
+### Past Releases
+|Version |Type |Released |Status |
+|:-----:|:------|:------|:------|
+|3.1|Minor |[2021-04-30](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2021/05/Work_Zone_Data-Exchange_v3.1_Reference_Document.pdf)|**Current** (Recommended)|
+|3.0|Major |[2020-09-22](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/09/Work_Zone_Data-Exchange_v3.0_Reference_Document.pdf); Release Webinar [Recording](http://itsa.adobeconnect.com/pj74s8ucfxkc/) and [Slides](https://www.transportation.gov/policy-initiatives/automated-vehicles/fgdcs-work-zone-data-exchange-wzdx)|Recommended|
+|2.0|Major |[2020-02-11](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/02/Work_Zone_Data_Exchange_v2_Specification.pdf)|Deprecated|
+|1.1|Major |[2018-09-15](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2019/08/WZDx-Data-Specification-1.1-FINAL.pdf)|Deprecated|
+
 
 
 ***
