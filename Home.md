@@ -17,6 +17,10 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 * If you like to join WZDWG or any of its subgroups, please send an email to [avdx@dot.gov](avdx@dot.gov)
 
 ***
+## **Public Calendar**
+* (Coming Soon)
+
+***
 ## **Work Zone Data Specification Releases**
 
 ### Future Releases
