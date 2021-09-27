@@ -32,6 +32,8 @@
 * 2020-11-19: WZDx Technical Assistance Subgroup Meeting #1 (kickoff): [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%231-(November-19,-2020)), [recording](https://connectdot.connectsolutions.com/pce16sylorzy/)
 * 2020-04-06: Technical Assistance Subgroup meeting #1: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Technical-Assistance-Subgroup-Meeting-Notes,-2020-04-06), [recording](https://connectdot.connectsolutions.com/pg9m54uob62w/)
 
+* [Technical Assistance Subgroup Archive](https://github.com/usdot-jpo-ode/wzdx/wiki/Technical-Assistance-Subgroup)
+
 **Worker Presence Subgroup**
 * 2021-02-17: Worker Presence Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/2021-02-17-Worker-Presence-Subgroup-meeting-%234), [recording](https://connectdot.connectsolutions.com/p6kg0z8jtcp4/)
 * 2021-01-13: Worker Presence Subgroup Meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-Meeting-%233,-2021-01-13), [recording](https://connectdot.connectsolutions.com/pnya7i3o53aq/)
