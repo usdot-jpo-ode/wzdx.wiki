@@ -59,7 +59,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ## **Technical Assistance Subgroup**
 
 * [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Technical-Assistance-Subgroup-Charter) 
-* 2021-10-07: WZDx Technical Assistance Subgroup Meeting #2: minutes, [recording](https://public.huddle.com/b/Xqqxgo/index.html), [slides](https://public.huddle.com/b/ldnqeq/index.html)
+* 2021-10-07: WZDx Technical Assistance Subgroup Meeting #2: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%232-(October-7,-2021)), [recording](https://public.huddle.com/b/Xqqxgo/index.html), [slides](https://public.huddle.com/b/ldnqeq/index.html)
 * 2021-06-03: WZDx Technical Assistance Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Technical-Assistance-Subgroup-Meeting-%231-(June-3,-2021)), [recording](https://public.huddle.com/b/KwMRkp/index.html), [slides](https://public.huddle.com/b/ZGRgvj/index.html
 )
 
