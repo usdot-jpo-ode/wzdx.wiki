@@ -18,7 +18,7 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 
 ***
 ## **Public Calendar**
-* (Coming Soon)
+View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calendar.google.com/calendar/embed?src=workzonedatawg%40gmail.com&ctz=America%2FNew_York).
 
 ***
 ## **Work Zone Data Specification Releases**
