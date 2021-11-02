@@ -65,7 +65,6 @@ Virtual Attendees:
   * Tony English commented that for workers present, consider adding longitudinal location of begin/end (start location / end location) of workers present, can be useful for many things like reduced speed when workers are present
   * Serge shared data consumer outreach activities of subgroup and they have a list of companies and have prepared survey questions for the data consumers. 
 
-
 **Smart Work Zone Subgroup Report-Out – SMZ Co-Chairs:**
   * Ben went over the activities and milestones of the smart work zone subgroup and highlighted PR#208 that is being proposed to add field device feature and specific field device objects in new SwzDeviceFeed
   * Todd walked through the Data flow diagram and specific changes of this new feed. New objects and their descriptions were also described by Todd. 
@@ -81,10 +80,25 @@ Virtual Attendees:
     * Katherine Smutzer: Do field devices currently tell you if they are functioning? Of give you an email?
     * Russell Holt - I think GREAT work SWZ team so far; the other field device type I'd like to see covered would/will be CVs themselves (outside of any FAP or DMS mounted on a WZ veh, that can already follow WZDx) - but really no need for me to mention as you've already noted CVs and AVs for future
    
-
 **Technical Assistance Subgroup Report-Out – TA Subgroup Co-Chairs:**
  * Curtis Hay described the activities and milestones of this subgroup focusing on creating an institutional buy-in and supporting early adopters as well as developing business rules for the new objects of the specification. 
   * Chuck Felice went over the institutional buy-in early adopter guide. Chuck highlighted that the current specification is relatively stable and most updates are being made to clean up confusing or redundant fields. 
+
+
+[1:58 PM] Ross Sheckler - iCone (Guest)
+Can I suggest we start 'keeping score' with a monthly or daily total of active jobs that are made available through a WZDX feed.  If we can start to show progress we can build momentum.  Our guess is there is roughly 50,000 daily lane closures in the construction season.
+
+[1:59 PM] Jacob Brady
+Following the previous discussion of this subgroup, I began working on a software library, specifically a .NET class library for WZDx v4.0 that defines all models and feed generation. I plan to release it open source, which would  reduce development effort for new producers and consumers.
+[2:03 PM] Nisar Ahmed
+Jacob Brady, do you have a timeline for .NET library. We could potentially use it in our project.
+
+[2:18 PM] Todd Hartnett
+I would have an interest in joining the Smart Work Zone committee as well.....
+
+
+
+
 
 
 **Near-Term Action Items for the WZDWG and Re-Chartering – WZDWG Co-Chairs:**
