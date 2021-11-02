@@ -61,19 +61,30 @@ Virtual Attendees:
   * Weimin covered the future plans for this subgroup
 
 **Worker Presence Subgroup Report-Out – WP Co-Chairs:**
-  * Kristin Virshbo talked about the activities and milestones of this subgroup and invited members to join this subgroup. The focus of this subgroup has been on PR # 206 to create new worker presence data structure. The confidence property has been added based on Waze scaling first then moved to low/medium/high.
+  * Kristin Virshbo talked about the activities and milestones of this subgroup and invited members to join this subgroup. The focus of this subgroup has been on PR # 206 to create new worker presence data structure. The confidence property has been added based on Waze scaling first then moved to low/medium/high. Additionally, the MN tool for reporting worker presence is currently under development. 
   * Tony English commented that for workers present, consider adding longitudinal location of begin/end (start location / end location) of workers present, can be useful for many things like reduced speed when workers are present
   * Serge shared data consumer outreach activities of subgroup and they have a list of companies and have prepared survey questions for the data consumers. 
 
 
 **Smart Work Zone Subgroup Report-Out – SMZ Co-Chairs:**
-
-
-
-    
+  * Ben went over the activities and milestones of the smart work zone subgroup and highlighted PR#208 that is being proposed to add field device feature and specific field device objects in new SwzDeviceFeed
+  * Todd walked through the Data flow diagram and specific changes of this new feed. New objects and their descriptions were also described by Todd. 
+  * Jennifer Hoerz asked if the smart work zone data feed would provide information on when construction starts and stops? - Neil Boudreau answered: we will cover how the SWZ feed can capture the start and end points for the work if that type of data is dynamically captured in the field
+  * Ross Sheckler mentioned that the list of objects still is missing portable signals, AFADs and flaggers - Jacob Brady answered: they are covered by LocationMarker, which we'll describe shortly
+  * Jacob Brady provided detail description of all the objects in the new feed - specifying that the bolded objects are required fields and others are optional. 
+  * Neil covered the action items and next steps and asked members to review PR#208 and vote on the PR. If the PR is passed, they will release SwzDeviceFeed 1.0 in December 2021. 
+  * Ross Sheckler from iCone expressed interest in being a co-chair - Ben answered - Ben mentioned You can self-nominate for the position and people will vote on the nominations before we start work again in December.
+  * Poll question: What other field device types would you like to see included in the specification? 
+    * Tony Leingang - consider Truck Mounted Attenuator (position, deployed or not, etc.) as a smart work zone device.
+    * Maaza Mekuria - emergency equipment 
+    * Ivo Kushkiev - For the Traffic Sensor devices you should be able to specify which directions the sensors are monitoring
+    * Katherine Smutzer: Do field devices currently tell you if they are functioning? Of give you an email?
+    * Russell Holt - I think GREAT work SWZ team so far; the other field device type I'd like to see covered would/will be CVs themselves (outside of any FAP or DMS mounted on a WZ veh, that can already follow WZDx) - but really no need for me to mention as you've already noted CVs and AVs for future
+   
 
 **Technical Assistance Subgroup Report-Out – TA Subgroup Co-Chairs:**
- 
+ * Curtis Hay described the activities and milestones of this subgroup focusing on creating an institutional buy-in and supporting early adopters as well as developing business rules for the new objects of the specification. 
+  * Chuck Felice went over the institutional buy-in early adopter guide. Chuck highlighted that the current specification is relatively stable and most updates are being made to clean up confusing or redundant fields. 
 
 
 **Near-Term Action Items for the WZDWG and Re-Chartering – WZDWG Co-Chairs:**
@@ -111,77 +122,14 @@ Virtual Attendees:
 **Polling - Questions and Responses Received During the Meeting:**
 
   * Poll #1: Who is in the audience today?
-    * State/Local DOT - ITS/Operations: 32.7%
-    * Software Developer: 12.2%
-    * U.S. DOT: 10.2%
-    * Contractor: 8.2%
-    * State/Local DOT - Geospatial Office: 6.1%
-    * Academia/Researcher: 6.1%
-    * Other: 6.1%
-    * State/Local DOT - Maintenance and Construction Staff: 4.1%
-    * Digital Map Developer: 4.1%
-    * Standards Developer: 4.1%
-    * Data Provider / Data Broker: 2.0%
-    * Automated Vehicle Developer: 2.0%
-    * Automotive Original Equipment Manufacturer (OEM): 2.0%
-    * Work Zone Workers/Managers: 0%
+    * State/Local DOT - ITS/Operations: %
+    * Software Developer: %
+    * U.S. DOT:%
+    * Contractor: %
+    * State/Local DOT - Geospatial Office: %
+    * Academia/Researcher:%
+ 
 
-  * Poll #2: Is this your first time attending a WZDWG meeting?
-    * No: 68.0%
-    * Yes: 32.0%
-
-  * Poll #3: What other features, spatial or non-spatial, would you like to see included in the specification? (all responses)
-    * Add more road event types such as special events.
-    * Signalized vs. un-signalized railroad crossings
-    * Whether architectural changes (> 1 meter) are being made for the specific work zone
-    * No further request
-    * Lane-level geometry, where available
-    * Bridge Clearance
-    * Lateral clearance
-    * Do not block driveway areas
-    * Smart Arrow board lane closure location and direction
-    * Geometries at the lane-level rather than only at segment-level
-    * Dynamic - real-time data from field devices
-    * Truck Restrictions for detours
-    * Lane-level geometry
-
-  * Poll #4: Please select all items that you would find valuable in a document designed to facilitate institutional buy-in.
-    * Data use-cases: 39.6%
-    * List of committed organizations: 18.9%
-    * Crucial role in reducing fatalities: 15.1%
-    * Impact on congestion of roadways: 15.1%
-    * Testimonials: 5.7%
-    * Unique value proposition: 5.7%
-
-  * Poll #5: What format would make an institutional buy-in document the most effective or useful?
-    * PowerPoint: 45.5%
-    * Executive Summary: 36.4%
-    * Video: 12.1%
-    * Webpage (GitHub Readme): 3.0%
-    * Webinar: 3.0%
-
-  * Poll #6: Which of the group's next three priorities are you most enthusiastic about? (select all that apply)
-    * Engaging with data producers and users: 44.2%
-    * Common terminology about worker presence: 37.2%
-    * Updating the WZDx Specification: 18.6%
-
-  * Poll #7: What topics or groups (if any) did we miss in the Worker Presence survey? Any other feedback?
-    * Require one response per agency
-    * In a given agency, what office is responsible for the definition of 'worker present'?
-    * Manufacturers who produce traffic control devices that are connected and that can push out work zone data
-    * Short-term daily (shift-based) work zone setups and the long-term permanent work zones
-    * Something that randomizes worker identity but sends signals of presence
-    * Work zone speed limits
-    * Traffic control companies: I am sure they were surveyed, but where they defined/broken out?
-    * Budgets
-    * I think there needs to be a differentiation between workers behind a physical barrier and workers not behind a physical barrier.
-work zone intrusions
-    * Perception of impact to worker safety through these data
-    * Difference between a short-term dynamic work area and a longer term multi month/year construction area
-    * Vis-a-vis traffic controls dependent on worker presence (e.g. speed limits in effect "when workers present")
-    * Speed limits
-    * Re: what workers are comfortable with for tracking, what about ITS cameras/sensors?
-
-
+ 
 **Update**
 * Final Voting results for version 3.1 proposed changes are listed below. All changes received minimum required votes. 
