@@ -1,6 +1,7 @@
 # **Work Zone Data Working Group Collaboration**
 ## Announcements
 * The Work Zone Data Working Group held its first meeting of the year on March 16, 2021. The purpose of this meeting was to update WZDWG members on the latest developments of the three chartered Subgroups (Specification Update Subgroup, Worker Presence Subgroup, and the Technical Assistance Subgroup) and propose new subgroups for the next specification development cycle, as well as provide updates on the Work Zone Data Exchange (WZDx) Demonstration Grants. If you would like to review the proceedings from the meeting please see the [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16) and [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/). 
+* The Work Zone Data Working Group held its second and final meeting of the year on November 2, 2021. [Slides](https://public.huddle.com/b/ldlyDW/index.html) and [recording](https://public.huddle.com/b/oVyqqq/index.html) of the meeting are now available. Minutes will be available soon.
 
 
 ## About the WZDWG
@@ -42,6 +43,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ## **Work Zone Data Working Group**
 
 *  [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
+* 2021-11-02: WZDWG semi-annual meeting: minutes, [slides](https://public.huddle.com/b/ldlyDW/index.html), [recording](https://public.huddle.com/b/oVyqqq/index.html)
 * 2021-09-28: WZDWG Open Governance Conversation #2: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Open-Governance-Conversation-%232), [slides](https://public.huddle.com/b/oVMVJR/index.html)
 * 2021-08-04: WZDWG Open Governance Conversation: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Open-Governance-Conversation), [slides](https://public.huddle.com/b/OPpkpJ/index.html)
 * 2021-03-16: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16), [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/)
