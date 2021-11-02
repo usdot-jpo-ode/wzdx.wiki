@@ -35,72 +35,54 @@ Virtual Attendees:
 **Discussion Summary:**
 
 **Sign-in and Welcome – WZDWG Co-Chairs:**
-  * Nate Deshmukh-Towery opened the meeting and went through the housekeeping/agenda items, along with the 2 initial polling questions.
+  * Nate Deshmukh-Towery and Dave Craig opened the meeting and went through the housekeeping/agenda items, along with the 2 initial polling questions.
 
 **Specification Update Subgroup Report-Out – Spec. Update Subgroup Co-Chairs:**
-  * Derald Dudley started the section, covering updates over the past 6 months, the subgroup’s activities and milestones that led up to the WZDWG meeting, and the first pull request (PR) - PR #157 – Add license property to RoadEventFeedInfo.
-    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PR #157._
-  * Jacob Brady then detailed PRs #145, #146, #147, #148, and #150.
-    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PRs #145, #146, #148, or #150._
-    * Re: PR #147 – Refactor LaneType Enumeration:
-      * Lynne Randolph: So, the lane enumeration is changing? or just deprecating values in it? Worried about backwards compatibility if you're removing some.
-        * Jacob Brady - they are just being deprecated (not being removed); the lane enumeration is not changing.
-        * Jacob Brady - Please see [Issue #153](https://github.com/usdot-jpo-ode/jpo-wzdx/issues/153) which discusses deprecating lane_number.
-      * Michael Schnuerle - For the bbox field, is it defined how this should be used? E.g., is it a simple rectangle squared with lat/long coordinates, and completely surrounding the geographic elements, or could it be a polygon that specifies a certain area of influence to be highlighted with bbox?
-        * Derald Dudley: the bbox is a rectangle, see [here](https://tools.ietf.org/html/rfc7946#section-5).
-      * Michael Schnuerle - Hi Derald. Is the rectangle aligned with edges at 0, 90, 180, 270, or is rotation allowed? Must it exactly include all geometries associated with it?
-        * Derald Dudley- Hey Michael, the spec says edges must follow lines of constant longitude, latitude, and elevation. I think rotation is allowed.
-        * Derald Dudley - there will be one bounding box per feed.
-      * Jacob Brady - the URL linked by Derald above is to the section of the GeoJSON spec regarding the Bounding Box.
-      * Frank Winters - Was the NENA standard considered for road names?  That standard will be followed by most State road data sets.
-        * Jacob Brady - Frank, from the input we got from producers and consumers so far, there was not apparent consensus on how to format the road name, so we didn't opt to restrict it to a specific format yet/for this release. We will definitely discuss it going forward.
-        * Derald W Dudley - Frank, NENA was not considered. The update subgroup can look at it in future cycles.
-      * Tony English - is the poly line supported now for the lane (or is this still only at the road level)?
-        * Derald W Dudley - Tony, geometries are at the segment level.  Update subgroup is aware that lane level geometries will likely be needed.
-  * Craig Moore then detailed PR#152 – Local Access Only.
-    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PR #157._
-    * A related business rule will be discussed in the Technical Assistance Subgroup report-out.
-  * Skylar Knickerbocker detailed WZDx feed examples, both LineString and MultiPoint, that represent a variety of common scenarios when creating road events.
-    * Skylar reviewed the “Scenario 1 Example – Detailed Lane”, the components of a TTC Zone and example, conformant code.
-      * Mariah Lynch - thank you SO MUCH for these examples.
-    * David Craig went over the WZDx Roadmap – how we’ve been adding road-level information within the WZDx Specification, but still supporting lane-level precision with a flexible adoption approach.
-      * David Craig - We’re evolving to a lane-level specification, WZDx is not just a road-level specification, I am trying to clear up the misunderstanding about this reduction/connotation of the specification.
-    * David detailed the future issues the Spec. Update Subgroup will tackle next development cycle (e.g., how to handle recurrent events).
-      * Lynne Randolph - +1 vote for recurrent events.
-      *	Sabrina Mosher - I agree.
-      * Jacob Brady - the discussion on recurrent events can be found [here](https://github.com/usdot-jpo-ode/jpo-wzdx/issues/6).
+  * Skylar went through the milestones and accomplishments of the subgroup
+  * Jacob Brady then detailed PRs #209 and #188.
+    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PRs #209 or #188._
+  * Skylar detailed PRs #198, #196, and #199 
+    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PRs #198 or #196 or #199._
+  * Jingwei Xu detailed PRs #175, #174, and #177 
+    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PRs #175 or #174 or #177._
+  * Dave Craig detailed PRs #176
+    * _WZDWG membership/meeting attendees didn't have any comments or feedback on PRs #176
+  * Dave Craig went over the future of the specification update subgroup and highlighted the intention of braking backward compatibility at most once per year 
+  * Jeremy A at HAAS asked if for those starting to publish WZDx compliant data starting 4.0 and the co-chairs recommend using v4.0 if possible. The current data producers are using a mix of 3.1 and 3.0 versions. 
+  * Jacob Brady mentioned that from a software development perspective the update from 3.1 to 4.0 is not significant and the 4.0 release will be accompanied by an update guide.
+
+ 
+**Specification Extension Subgroup Report-Out – Specification Extension Co-Chairs:**
+  * Frank Winters went over the activities and milestones of this subgroup and the PRs that they have been involved with. 
+  * Eric Kolb described the prototype activities of Google with NYS DOT for low bridge clearances. Google will work with state DOTs to get more low bridge clearances data feeds. For any DOT's that would like to begin engagement with Google on WZDx data ingestion, they can reach out geodata-americas@google.com
+  * Frank Winters discussed the balance between keeping Work Zone feed simple while expanding value conveying non-work zone data. 
+  * Derald Dudley covers PR #205 related to a new road restriction feed. 
+  * _WZDWG membership/meeting attendees didn't have any comments or feedback on PRs #205
+  * Weimin covered the future plans for this subgroup
+
+**Worker Presence Subgroup Report-Out – WP Co-Chairs:**
+  * Kristin Virshbo talked about the activities and milestones of this subgroup and invited members to join this subgroup. The focus of this subgroup has been on PR # 206 to create new worker presence data structure. The confidence property has been added based on Waze scaling first then moved to low/medium/high.
+  * Tony English commented that for workers present, consider adding longitudinal location of begin/end (start location / end location) of workers present, can be useful for many things like reduced speed when workers are present
+  * Serge shared data consumer outreach activities of subgroup and they have a list of companies and have prepared survey questions for the data consumers. 
+
+
+**Smart Work Zone Subgroup Report-Out – SMZ Co-Chairs:**
+
+
+
+    
 
 **Technical Assistance Subgroup Report-Out – TA Subgroup Co-Chairs:**
-  * Curtis Hay detailed the introductory slides to the section – subgroup mission statement, agenda for the report-out, etc.
-    * The TA Subgroup's main aim is to really help out those implementing the WZDx Specification, offering commensurate solutions to their implementation pain points.
-  * Shane Zumpf went over the Business Rules that the Technical Assistance Subgroup has put together – both the existing rules, and the new ones, resulting out of this development cycle.
-  * Chuck Felice detailed the working group publications that the Technical Assistance Subgroup has put together – the Early Adopters’ Guide and IOO Self-Validation Checklist.
-  * Chuck Felice also detailed the issues the subgroup will tackle in its next re-chartering over the subsequent six months.
-    * Faisal Saleem - with regards to "Creating a Document to Facilitate Institutional Buy-In" (one of the subgroups’ activities in the next cycle) - to continue make the case, we may need a short video showcasing GM and others to highlight the need here.
-    * Tony English - we do have an open source RSM to WZDx 3.0 translator.
-    * Ashley Nylen - RE: facilitating institutional buy-in, we here at CDOT had a succinct memo/roadmap approach that we used when approaching leadership. Would be happy to contribute that language in the document.
-      * **ACTION ITEM**: Nate Deshmukh Towery (USDOT): Ashley and Tony - both of those sound like excellent resources that we'd love to share with the community. I'll follow up with you after this meeting for them.
-      * Tony English - great, would love to the translator was done for Deb Curtis at TFHRC and is now being extended to CARMA cloud for ADS.
+ 
 
-**Worker Presence Subgroup Report-Out – WP Subgroup Co-Chairs:**
-  * Kristin Virshbo opened the section by reviewing the subgroup’s introductory slides, purpose, objectives, agenda for today, etc.
-    * Kristin Virshbo then detailed the worker presence survey goals and method.
-      * E.g., how stakeholders are defining worker presence, takeaways from IOO survey respondents (part of Survey Track A), etc.
-  * Serge Beaudry detailed takeaways of Survey Track B, including takeaways from the equipment provider respondents.
-    * Also detailed privacy, ethics, and liability takeaways from the survey.
-  * Luke Urie detailed respondents’ work zone data uses, data consumer respondent takeaways, and the emphasis on timeliness and accuracy (of worker presence data reporting) that was surmised from the survey analysis.
-    * Mark Mockett - the Survey Report can be found [here](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/documents/Work_Zone_Data_Survey_Report_2021-03-08.pdf).
-    * David Aylesworth - It seems there's a fine line between a mobile device and wearable gps, so interesting to see the difference in how they're perceived.
-      * Kris Milster - David, yeah that is an interesting point. Is it a perception of a device or is it due to function (e.g., does that fact that a safety vest is not "smart" cause issues?)?
 
-_**Scheduled Break**_
+**Near-Term Action Items for the WZDWG and Re-Chartering – WZDWG Co-Chairs:**
+  * 
 
-**Near-Term Action Items for the Membership – WZDWG Co-Chairs:**
-  * David Craig reviewed the pull request voting timeline and procedure.
-    * Benajmin Acimovic - How do we confirm who votes for a specific organization?
-    * Mahsa Ettefagh - Ben, once you decide among your own organization, you can email the name of the voting member to avdx@dot.gov. This person should cast a vote on the Survey Monkey link which will be sent out after this meeting.
-  * David reviewed the scope and objectives/benefits for the three existing WZDWG Subgroups being proposed for the next development cycle.
-  * Nate reviewed the scope and objectives/benefits for the two new WZDWG Subgroups being proposed for the next development cycle
+
+
+**WZDWG Governance and WZDx Future Planning - WZDWG Co-Chairs:**
+
 
 **WZDx Demonstration Grants - Todd Peterson (FHWA):**
   * Todd Peterson reviewed the WZDx Demonstration Grant recipients and the overall goal of FHWA’s grant program – i.e., addressing travel management issues on behalf of both the travelers and the agencies.
