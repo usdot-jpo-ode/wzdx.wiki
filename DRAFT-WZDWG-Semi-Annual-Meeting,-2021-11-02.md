@@ -208,4 +208,41 @@ Poll Question: For data consumers who would be using WZDx data feeds in their cu
 
  
 **Update**
-* Final Voting results for version 3.1 proposed changes are listed below. All changes received minimum required votes. 
+* Final Voting results for version 4.0 proposed changes are listed below. All changes received minimum required votes. 
+
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Organization</b></th>
+    <th class="tg-yw4l"><b>POC Name</b></th>
+    <th class="tg-yw4l"><b>Core Details PR</b></th>
+    <th class="tg-yw4l"><b>Lane Type PR</b></th>
+    <th class="tg-yw4l"><b>Restriction Object PR</b></th>
+    <th class="tg-yw4l"><b>Vehicle Impact PR</b></th>
+    <th class="tg-yw4l"><b>Location Verify Method PR</b></th>
+    <th class="tg-yw4l"><b>Speed Limit Unit PR</b></th>
+    <th class="tg-yw4l"><b>Deprecate LRS Type and URL PR</b></th>
+    <th class="tg-yw4l"><b>Deprecate Lane Number PR</b></th>
+    <th class="tg-yw4l"><b>Deprecate Old Properties PR</b></th>
+    <th class="tg-yw4l"><b>Restriction Road Event PR</b></th>
+    <th class="tg-yw4l"><b>Worker Presence PR</b></th>
+    <th class="tg-yw4l"><b>SwzDeviceFeed PR</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">MTC</td>
+    <td class="tg-yw4l">Nisar Ahmed</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+
+ </table>
+
