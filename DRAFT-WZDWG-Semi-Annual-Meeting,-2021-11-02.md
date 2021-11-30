@@ -1,7 +1,62 @@
 Virtual Attendees:
 
-* Booz Allen Hamilton- Mahsa Ettefagh 
-* 
+* Adam Carreon ArizonaDOT
+* Alex Demisch
+* Alexander Lemka
+* Amos Castillo
+* Ashley Nylen, CDOT
+* Benjamin A CDOT
+* Brandon Patocka (City of Omaha-Parking & Mobility)
+* Brandon Saylor
+* Catherine Huebsch
+* Chris Lambert
+* Christina Bennett
+* Christopher Poe (MHI)
+* Chuck Felice (UDOT)
+* Clayton Burke
+* Craig Moore
+* Daniel Rowe
+* Daniel Smith
+* Daniela Bremmer
+* David Fosbroke
+* David Rush
+* Derald Dudley
+* Eric Kolb Google Google
+* Esayas (Colorado DOT)
+* Faisal Saleem
+* Frank Winters
+* Garrett Schreiner
+* Greg Matthews
+* Hadrian Merced Hernandez
+* Heather Hilgers - CDOT 
+* Hua Xiang
+* Jacob Larson (City of Omaha, Parking and Mobility)
+* Jennifer Petrario
+* Jenny Gashasy(Google)
+* Jeremy A (HAAS Alert)
+* Katherine Smutzer
+* Kristin Virshbo, Castle Rock Associates 
+* Maaza Mekuria
+* Mark Mockett
+* Martha Kapitanov
+* Meredith Nelson
+* Michelle Moser
+* Milford Ulven
+* Mischa Kachler
+* Molly Behan
+* Muyi Zhou
+* Nate Deshmukh-Towery
+* Neil Boudreau
+* Peter Stresino
+* Praveen Edara 
+* Ross Sheckler - iCone 
+* Russell Holt
+* Sabrina Mosher (SwRI)
+* Sinclair Stolle
+* Steve Sill
+* Timothy Fiato
+* Tony Leingang
+* Willy Sorenson
 
 
 **The slides from this meeting are available [here](xxx).**
@@ -83,30 +138,18 @@ Virtual Attendees:
 **Technical Assistance Subgroup Report-Out – TA Subgroup Co-Chairs:**
  * Curtis Hay described the activities and milestones of this subgroup focusing on creating an institutional buy-in and supporting early adopters as well as developing business rules for the new objects of the specification. 
   * Chuck Felice went over the institutional buy-in early adopter guide. Chuck highlighted that the current specification is relatively stable and most updates are being made to clean up confusing or redundant fields. 
-
-
-[1:58 PM] Ross Sheckler - iCone (Guest)
-Can I suggest we start 'keeping score' with a monthly or daily total of active jobs that are made available through a WZDX feed.  If we can start to show progress we can build momentum.  Our guess is there is roughly 50,000 daily lane closures in the construction season.
-
-[1:59 PM] Jacob Brady
-Following the previous discussion of this subgroup, I began working on a software library, specifically a .NET class library for WZDx v4.0 that defines all models and feed generation. I plan to release it open source, which would  reduce development effort for new producers and consumers.
-[2:03 PM] Nisar Ahmed
-Jacob Brady, do you have a timeline for .NET library. We could potentially use it in our project.
-
-[2:18 PM] Todd Hartnett
-I would have an interest in joining the Smart Work Zone committee as well.....
-
-
-
-
+  * Ross Sheckler - iCone - Can I suggest we start 'keeping score' with a monthly or daily total of active jobs that are made available through a WZDX feed. If we can start to show progress we can build momentum.  Our guess is there is roughly 50,000 daily lane closures in the construction season.
+  * Jacob Brady - Following the previous discussion of this subgroup, I began working on a software library, specifically a .NET class library for WZDx v4.0 that defines all models and feed generation. I plan to release it open source, which would  reduce development effort for new producers and consumers.
+  * Nisar Ahmed - Do you have a timeline for .NET library. We could potentially use it in our project.
 
 
 **Near-Term Action Items for the WZDWG and Re-Chartering – WZDWG Co-Chairs:**
-  * 
-
-
+  * Review pull requests and cast vote via the post-meeting survey link for inclusion in WZDx Specification version 4.0
+  * Call for Co-Chair volunteers to help lead the WZDWG and its 5 subgroups
 
 **WZDWG Governance and WZDx Future Planning - WZDWG Co-Chairs:**
+  * Exploring options and getting feedback from the community: hosted two Open Community Governance Meetings on August 4th and September 28th to discuss options and solicit feedback from the WZDWG
+  * Email avdx@dot.gov with additional thoughts/guidance on long-term governance
 
 
 **WZDx Demonstration Grants - Todd Peterson (FHWA):**
@@ -135,14 +178,33 @@ I would have an interest in joining the Smart Work Zone committee as well.....
 
 **Polling - Questions and Responses Received During the Meeting:**
 
-  * Poll #1: Who is in the audience today?
-    * State/Local DOT - ITS/Operations: %
-    * Software Developer: %
-    * U.S. DOT:%
-    * Contractor: %
-    * State/Local DOT - Geospatial Office: %
-    * Academia/Researcher:%
- 
+Poll Question: Who is in the audience today? 
+    * Contractor and/or Software Developer – 10%
+    * Data Broker / Aggregator – 4%
+    * Mapping and Navigation Industry – 4%
+    * State/Local DOT/Work Zone Data Provider – 60%
+    * U.S. DOT or Other – 22%
+Poll Question: Is this your first time attending a WZDWG meeting? 
+    * No – 82%
+    * Yes – 18% 
+Poll Question: Are you more or less likely to consume or publish worker presence with the proposed specification change in the future? Please share your reasons in the chat.
+    * Not sure – 39%
+    * Yes – 61%
+Poll Question: What would you like to see the Technical Assistance Subgroup work on in the coming cycle? (select all that apply)
+    * Develop video guides
+    * Write a user guide
+    * Write version transition documentation
+    * Develop materials for data consumers
+    * Perform outreach to data consumers (coordinate with Worker Presence Subgroup)
+Poll Question: For data producers who are/would be implementing WZDx, what is your current perspective on developing and producing a WZDx feed?
+    * Currently producing a WZDx feed – 25%
+    * Working to develop a WZDx feed at a pilot or prototype phase; no commitment yet to timing – 25%
+    * Interested in developing/producing a WZDx feed, but not yet planning to do so – 8%
+    * N/A – 17%
+    * Actively developing a WZDx feed, with publication expected in the next 12 months – 25%
+Poll Question: For data consumers who would be using WZDx data feeds in their current or future products, what is your current perspective on WZDx feed consumption?
+    * N/A – 25%
+    * Consuming (or actively working to consume) WZDx data in a pilot/testing/demonstration environment to inform future decisions – 75%
 
  
 **Update**
