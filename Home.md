@@ -11,9 +11,11 @@ The Work Zone Data Working Group (WZDWG), established in 2019 under the Federal 
 
 * See the general landing page of the Work Zone Data Working Group on GeoPlatform [here](https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/).
 
-* For a webinar with additional background on the WZDx Specification, see [here ](http://itsa.adobeconnect.com/psbfh0id51iv/).
+* For a webinar with additional background on the WZDx Specification, see [here](http://itsa.adobeconnect.com/psbfh0id51iv/).
 
 * For a presentation deck providing an overview of the WZDx Specification, see the following [slides](https://www.its.dot.gov/resources/pdf/WZDx_Webinar_Presentation_26FEB2019.pdf).
+
+* Meet our Winter 2021 / Spring 2022 [co-chairs](https://github.com/usdot-jpo-ode/wzdx/wiki/Co-Chairs-for-Winter-2021---Spring-2022-Development-Cycle). 
 
 * If you like to join WZDWG or any of its subgroups, please send an email to [avdx@dot.gov](avdx@dot.gov)
 
