@@ -179,30 +179,41 @@ Virtual Attendees:
 **Polling - Questions and Responses Received During the Meeting:**
 
 Poll Question: Who is in the audience today? 
+
     * Contractor and/or Software Developer – 10%
     * Data Broker / Aggregator – 4%
     * Mapping and Navigation Industry – 4%
     * State/Local DOT/Work Zone Data Provider – 60%
     * U.S. DOT or Other – 22%
+
 Poll Question: Is this your first time attending a WZDWG meeting? 
+
     * No – 82%
     * Yes – 18% 
+
 Poll Question: Are you more or less likely to consume or publish worker presence with the proposed specification change in the future? Please share your reasons in the chat.
+
     * Not sure – 39%
     * Yes – 61%
+
 Poll Question: What would you like to see the Technical Assistance Subgroup work on in the coming cycle? (select all that apply)
+
     * Develop video guides
     * Write a user guide
     * Write version transition documentation
     * Develop materials for data consumers
     * Perform outreach to data consumers (coordinate with Worker Presence Subgroup)
+
 Poll Question: For data producers who are/would be implementing WZDx, what is your current perspective on developing and producing a WZDx feed?
+
     * Currently producing a WZDx feed – 25%
     * Working to develop a WZDx feed at a pilot or prototype phase; no commitment yet to timing – 25%
     * Interested in developing/producing a WZDx feed, but not yet planning to do so – 8%
     * N/A – 17%
     * Actively developing a WZDx feed, with publication expected in the next 12 months – 25%
+
 Poll Question: For data consumers who would be using WZDx data feeds in their current or future products, what is your current perspective on WZDx feed consumption?
+
     * N/A – 25%
     * Consuming (or actively working to consume) WZDx data in a pilot/testing/demonstration environment to inform future decisions – 75%
 
