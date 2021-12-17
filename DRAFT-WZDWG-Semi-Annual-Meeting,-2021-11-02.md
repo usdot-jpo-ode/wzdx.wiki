@@ -224,7 +224,6 @@ Poll Question: For data consumers who would be using WZDx data feeds in their cu
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Organization</b></th>
-    <th class="tg-yw4l"><b>POC Name</b></th>
     <th class="tg-yw4l"><b>Core Details PR</b></th>
     <th class="tg-yw4l"><b>Lane Type PR</b></th>
     <th class="tg-yw4l"><b>Restriction Object PR</b></th>
@@ -238,9 +237,264 @@ Poll Question: For data consumers who would be using WZDx data feeds in their cu
     <th class="tg-yw4l"><b>Worker Presence PR</b></th>
     <th class="tg-yw4l"><b>SwzDeviceFeed PR</b></th>
   </tr>
-  <tr>
+
+ <tr>
+    <td class="tg-yw4l">Arizona DOT</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">ATSSA</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Austin Transportation Department</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Castle Rock Associates</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Colorado Department of Transportation</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">CTDOT</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">General Motors</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Google, Inc.</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">HERE</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Hillsborough County BOCC, Florida - Engineering and Operations</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">IBI Group</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Iowa DOT</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">Iowa State University</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Maryland DOT State Highway Administration</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">MassDOT - Highway Division</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">MCDOT</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
     <td class="tg-yw4l">MTC</td>
-    <td class="tg-yw4l">Nisar Ahmed</td>
     <td class="tg-yw4l">Yes</td>
     <td class="tg-yw4l">Yes</td>
     <td class="tg-yw4l">Yes</td>
@@ -255,5 +509,244 @@ Poll Question: For data consumers who would be using WZDx data feeds in their cu
     <td class="tg-yw4l">Neutral</td>
   </tr>
 
+ <tr>
+    <td class="tg-yw4l">Navjoy Inc</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">NCDOT</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">NYS/ NSGIC</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">ODOT - DriveOhio</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">one.network</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">NEutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Qlynx Technologies</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Rhode Island DOT</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Seattle DOT</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Southwest Research Institute</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Trihydro Corporation</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Ver-MAc</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+ <tr>
+    <td class="tg-yw4l">Ville de Quebec</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l">Virginia Department of Transportation</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+
+<tr>
+    <td class="tg-yw4l">Washington State Department of Transportation</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+  </tr>
+
+<tr>
+    <td class="tg-yw4l">Woolpert</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Yes</td>
+    <td class="tg-yw4l">Neutral</td>
+    <td class="tg-yw4l">No</td>
+    <td class="tg-yw4l">No</td>
+  </tr>
  </table>
 
