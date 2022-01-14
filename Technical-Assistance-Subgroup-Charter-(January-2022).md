@@ -67,9 +67,9 @@ The subgroup shall develop an annual summary of accomplishments and planned acti
 
 The WZDWG Chair may request that the subgroup prepare special reports, white papers, technical papers, briefings and the like to address pertinent issues, crosscutting activities, and/or urgent matters consistent with larger FGDC community needs. These requests may come from one or several FGDC offices - the Office of the Secretariat, Coordination Group, or Member Agencies. The Work Zone Data v3 Specification Update Subgroup, through the WZDWG Chair, will submit content for the FGDC Annual Report each year, as requested by the FGDC Secretariat.
 
-The subgroup shall publish information about its activities on the WZDx GitHub wiki page (https://github.com/usdot-jpo-ode/jpo-wzdx/wiki). References may need to be established between independent sites and the FGDC Transportation Subcommittee site.
+The subgroup shall publish information about its activities on the [WZDx GitHub wiki page](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki). References may need to be established between independent sites and the FGDC Transportation Subcommittee site.
 
 ## APPROVALS
 This charter will remain in effect for a maximum of twelve (12) months, or until amended, replaced, or terminated by the WZDWG Chair, the Transportation Subcommittee Chair, the FGDC Steering Committee, or the FGDC Coordination Group.
 
-This charter shall be posted on the GeoPlatform Communities web site at https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/ as well as the Work Zone Data Exchange GitHub wiki page (https://github.com/usdot-jpo-ode/jpo-wzdx/wiki).
+This charter shall be posted on the [GeoPlatform Communities web site](https://communities.geoplatform.gov/ngda-transportation/work-zone-data-working-group/) as well as the Work Zone Data Exchange [GitHub wiki page](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki).
