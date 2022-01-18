@@ -34,7 +34,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ### Past Releases
 |Version |Type |Release Date |Status |Notes |
 |:----:|:------|:------|:------|:-----|
-|4.0|Major|2021-12-15|**Current** (Recommended)|Release Notes
+|4.0|Major|2021-12-15|**Current** (Recommended)|[Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v40)
 |3.1|Minor |[2021-04-30](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2021/05/Work_Zone_Data-Exchange_v3.1_Reference_Document.pdf)|Recommended| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v31)|
 |3.0|Major |[2020-09-22](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/09/Work_Zone_Data-Exchange_v3.0_Reference_Document.pdf)|Recommended| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v30); Release Webinar [Recording](http://itsa.adobeconnect.com/pj74s8ucfxkc/) and [Slides](https://www.transportation.gov/policy-initiatives/automated-vehicles/fgdcs-work-zone-data-exchange-wzdx)|
 |2.0|Major |[2020-02-11](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/02/Work_Zone_Data_Exchange_v2_Specification.pdf)|Not Supported| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v20)|
