@@ -1,3 +1,5 @@
+Revised February 2022
+
 ## **PURPOSE**
 The Transportation Subcommittee (TSC) Work Zone Data Working Group (WZDWG) Worker Presence Subgroup is the lead steward in accelerating the inclusion of worker presence information in the WZDx specification, and supporting the publication and use of these data to improve worker safety, alert drivers to reduce speed, signal to an Automated Driving System (ADS) to transfer control to a human driver before entering a work zone, and other potential uses. This subgroup is open to all Work Zone Data Working Group (WZDWG) members.
 
@@ -9,31 +11,26 @@ The Worker Presence Subgroup is accountable to and provides recommendations to t
 
 The scope of the Subgroup includes: 
 
-1. WZDx Specification Update
-   1. Review current definitions of worker presence in existing standards and in a small representative sample of state and local regulations (5-10 jurisdictions), and recommend one or more approaches to aligning on a common terminology for the WZDx specification;
-   2. Work with the Specification Update Subgroup and Smart Work Zone Subgroup on updates to the specification to capture real-time worker presence information in a way that is accessible for data producers and useful for data consumers;
-2. Stakeholder Engagement
-   1. Interview data producers and data users to better understand their capabilities and prioritize their need(s) for worker presence data, for consideration in updates to the WZDx specification; 
-   2. Work with the WZDx Demonstration Grant awardees that are considering including worker presence information in their feed(s) to understand how they implement them;
-3. Awareness and Education
-   1. Develop a one-pager to educate members of the WZDWG about worker presence information, including its importance for improving worker safety, the value of including it info in WZDx feeds, and barriers to broader availability of it;
-   2. Work with FHWA’s Put Work Zones on the Map campaign to educate other work zone stakeholders about worker presence, including:
-      1. The importance of alerting drivers about worker presence;
-      2. The need for work zone and worker presence information for Advance Driver Assistance Systems and Automated Driving Systems;
-      3. Improving awareness and understanding of worker presence tracking among work zone workers.
-
-
+1. Stakeholder Engagement
+   1. Interview data producers and data users to better understand their capabilities and needs for worker presence data, and to understand how well the worker presence updates in WZDx version 4.0 (v4.0) meet those capabilities and needs;
+   1. Work with the WZDx Demonstration Grant awardees and other early adopters that are considering including worker presence information in their feed(s) to understand how they implement the new information, including which (if any) of the new properties they use;
+   1. Raise awareness about recent changes to the WZDx specification that make generating and sharing worker presence data easier
+1. Awareness and Education
+   1. Develop a one-pager to educate members of the WZDWG about worker presence information, including its importance for improving worker safety, the value of including it info in WZDx feeds, and barriers to broader availability of it
+   1. Investigate outcomes and issues that arose as part of stakeholder engagement conducted through FHWA’s Put Work Zones on the Map campaign.
+1. WZDx Specification
+   1. Review and evaluate how the new worker presence properties included in WZDx version 4.0 meet the need for worker presence information and create new GitHub issues for any proposed revisions or additions to the properties;
+   1. Work with the Specification Update Subgroup and Smart Work Zone Subgroup on further updates to the specification to create real-time data about worker presence in a way that is accessible for data producers (including infrastructure owner operators, smart work zone vendors, and contractors) and useful for data consumers.
  
 ## **ACTIVITIES AND MILESTONES**
 
-|**Activity / Milestone** | **Expected Date** |
-|-------------------------|-----------------| 
-| **Subgroup Kickoff** <ul><li>Re-introduce co-chairs and review subgroup purpose and scope.</li><li>Introduce proposed activities and timeline for current development cycle.</li></ul> | May 28, 2021 |
-| **Develop common terminology & update GitHub issue** <ul><li>Update the GitHub issue for WorkersPresent field with relevant takeaways from Worker Presence Survey results and proposed approach to modifying/supplementing WorkersPresent field.</li><li>Review other specifications and standards for terminology and definitions related to worker presence.</li><li>Develop possible terminology and definitions to include in a revision to the WZDx specification.</li><li>Participate in Specification Update Subgroup meetings to advocate for and coordinate including a worker presence update in WZDx vNext.</li></ul>| June 25, 2021 |
-| **Document planned approaches to integrating worker presence** <ul><li>Identify WZDx Demonstration Grant awardees planning to integrate worker presence in their systems.</li><li>Participate in interviews with jurisdictions planning to include worker presence information in their WZDx feed to learn about their process.</li></ul> | July 23, 2021 |
-| **Engage with prospective data users** <ul><li>Identify prospective WZDx data users who have expressed interest in using worker presence data.</li><li>	Meet with data users to discuss worker presence information needs and barriers, such as data quality, WZDx feed updates interval, etc.</li></ul>| July 23, 2021 |
-| **Pull request for WorkersPresent field changes** <ul><li>Draft and finalize pull request to update/supplement WorkersPresent field to meet capabilities of data producers and needs of data consumers.</li><li>Present proposed specification changes to the Specification Update Subgroup.</li></ul>| August 19, 2021 |
-| **Develop one-pager encouraging adoption of WorkersPresent field** <ul><li>Document the importance for improving worker safety and the value of including worker presence info in WZDx feeds.</li><li>Document strategies to overcome barriers to the publishing accurate and reliable worker presence information.</li><li>Publish and share one-pager with the WZDWG and broader community.</li></ul>| September 24, 2021 |
+**Activity / Milestone** | **Expected Completion Date** 
+-------------------------|----------------- 
+**Subgroup Kickoff** <ul><li>Introduce co-chairs and review subgroup purpose and scope.</li><li>Discuss proposed activities and timeline for current development cycle.</li></ul> | January 2022
+**Interview data users** <ul><li>Identify prospective WZDx data users who have expressed interest in using worker presence data.</li><li>Meet with data users to discuss worker presence information needs and barriers, such as the data quality, update frequency, etc.</li></ul> | March 2022
+**Interview data producers** <ul><li>Identify data producers planning to integrate worker presence in their systems.</li><li>Participate in interviews with jurisdictions planning to include worker presence information in their WZDx feed to learn about their process.</li></ul> | May 2022
+**Develop one-pager encouraging adoption of Worker Presence object** <ul><li>Document the importance for improving worker safety and the value of including worker presence info in WZDx feeds based on conversations with data users and data producers.</li><li>Document strategies to overcome barriers to the publishing accurate and reliable worker presence information.</li><li>Publish and share one-pager with the WZDWG and broader community.</li></ul> | June 2022
+**Present to Work Zone Data Working Group** <ul><li>Present findings to the Work Zone Data Working Group at the semi-annual meeting in mid-July</li></ul> | Mid-July 2022
 
 ## **CO-CHAIRS** 
 The WZDx Worker Presence Subgroup co-chairs shall be from organizations which are active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of data relevant to the mission of the WZDWG. The subgroup should have a minimum of two (2) and maximum of four (4) co-chairs that represent both data producers and users.
