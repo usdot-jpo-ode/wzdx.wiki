@@ -1,4 +1,5 @@
-Latest updates as of 05112021
+Latest updates as of 02-22-2022<br />
+**Note:** New changes are in bold.
 ## **PURPOSE**
 The Federal Geographic Data Committee (FGDC) Transportation Subcommittee (TSC) Work Zone Data Working Group (WZDWG) extends the United States Road Specification (USRS) to accommodate work zones. The WZDWG defines explicit, comprehensive, and consistent definitions of the features, attributes, and vocabulary needed to model work zone activity data.
 ## **AUTHORITIES**
@@ -32,7 +33,8 @@ Work Zone Data Working Group activities support the objectives presented above b
 5. Defining an explicit, comprehensive, and consistent vocabulary related to work zone activity data.
 6. Managing the FGDC standards adoption process.
 7. Publishing the Work Zone Data Specification.
-8. Frequently reviewing and updating the Work Zone Data Specification and related business rules to keep it relevant and useful.
+8. Frequently reviewing and updating the Work Zone Data Specification and related business rules to keep it relevant and useful.<br />
+9. **Defining and tracking metrics associated with adoption and development, as well as setting goals when appropriate.**
 
 ## **MEMBERSHIP**
 The WZDWG is open to federal, state, local, tribal, academic, and private agencies, organizations, and institutions. Members are expected to be active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of work zone activity data within their community. Each member organization should designate one representative as their primary point of contact and inform the WZDWG Chair. 
@@ -50,7 +52,8 @@ The WZDWG Chair and Co-chairs may establish subgroups to accomplish the objectiv
 6. WZDWG Chair and Co-chairs may approve minor changes (e.g., grammatical updates) to the specification and periodically implement these minor updates to the specification on GitHub without the requirement of member voting and approval.
 7. Editing rights to the WZDWG GitHub repository will be granted to appropriate co-chairs at the beginning of each specification update cycle.
 8. Issues needing to be resolved will be referred promptly to the Transportation Subcommittee Chair for schedule and resolution.
-9. The WZDWG may establish additional rules and procedures for conducting WZDWG-related business.
+9. **The WZDWG co-chairs are responsible for overseeing subgroup activities and retain the right to veto changes to the subgroup charters.**
+10. The WZDWG may establish additional rules and procedures for conducting WZDWG-related business.
 
 ## **COORDINATION RESPONSIBILITIES**
 The WZDWG will employ the tools and mediums best suited to meet its responsibilities such as online webinars, teleconferences, national user forums, annual research initiatives, and cooperative venues, pursuant to the availability of resources. The WZDWG Chair or Co-chairs will coordinate working group activities with other working groups and subcommittees, FGDC coordination groups, and other appropriate parties that are relevant to accomplishing key activities and effectively growing the geospatial community.
@@ -62,11 +65,10 @@ at https://www.geoplatform.gov/resources/communities/. A reference to the WZDWG 
 
 ## **APPROVALS**
 This Charter will remain in effect until amended or replaced or until terminated by the Transportation Subcommittee
-Chair, the FGDC Steering Committee, or FGDC Coordination Group. This Charter will be posted on the GeoPlatform
-Communities web site at https://www.geoplatform.gov/resources/communities/.
+Chair, the FGDC Steering Committee, or FGDC Coordination Group. **The charter will be shared with the WZDWG community for review and feedback at least once per year.** This Charter will be posted on the GeoPlatform Communities web site at https://www.geoplatform.gov/resources/communities/.
 
 ## **Voting Members**
-WZDWG membership open to the community. Members are expected to be active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of road work zone activity data within their community. Voting members must be in a position where they are publishing or consuming work zone activity data. Only one vote per each voting organization will be accepted on each of the pull requests put forth for the WZDWG to review.  In addition to attending two WZDWG meetings a year, voting members may volunteer for membership in specification development-related subgroups and attend monthly touch-base meetings to monitor progress and provide updates on subgroup activities. The ideal participant from each organization is a senior leader with direct or delegated decision making authority who is intimately familiar with their organization’s work zone-related data assets, needs, and challenges. They should have a deep level of technical acumen, commensurate with the level of specific data sets used by their organization. They will ideally be in a position to drive adoption (e.g., establishing data feeds or standards) within their organization.
+WZDWG membership is open to the community. Members are expected to be active in the development and application of policies related to the creation, publication, consumption, mapping, and analysis of road work zone activity data within their community. Voting members must be in a position where they are publishing or consuming work zone activity data. Only one vote per each voting organization will be accepted on each of the pull requests put forth for the WZDWG to review, **and in the election of co-chairs of the WZDWG or its subgroups**.  In addition to attending two WZDWG meetings a year, voting members may volunteer for membership in specification development-related subgroups and attend monthly touch-base meetings to monitor progress and provide updates on subgroup activities. The ideal participant from each organization is a senior leader with direct or delegated decision making authority who is intimately familiar with their organization’s work zone-related data assets, needs, and challenges. They should have a deep level of technical acumen, commensurate with the level of specific data sets used by their organization. They will ideally be in a position to drive adoption (e.g., establishing data feeds or standards) within their organization.
 
 ## **Non-Voting Members**
 WZDWG membership is open to all. However, those organizations that are not deemed voting members are categorized as observers and will receive a general invitation to the WZDWG. These organizations will not be selected as WZDWG Co-Chair(s) and will not have voting rights. However, their feedback and inputs are documented as part of WZDWG summary reports.
