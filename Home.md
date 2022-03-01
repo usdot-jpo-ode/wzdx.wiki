@@ -84,6 +84,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ***
 ## **Specification Extension Subgroup**
 
+* [Charter-March 2022](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Extension-Charter---March-2022)
 * [Charter-June 2021](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Extension-Subgroup-Charter)
 * 2021-06-22: WZDx Specification Extension Subgroup Meeting: [minutes], [recording](https://web.microsoftstream.com/video/8697cedf-9fad-43f7-a0f9-585fcc4ea8d6)
 
