@@ -1,0 +1,26 @@
+
+## v4.0 Development Cycle (May-September 2021)
+* 2021-09-23: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2021-09-23-Specification-Update-and-Specification-Extension-Subgroups), [recording](https://public.huddle.com/b/DKvxwJ/index.html)
+* 2021-07-29: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2021-07-29-WZDx-Specification-Update-Subgroup-meeting), [recording](https://public.huddle.com/b/vLjGjg/index.html)
+* 2021-06-30: WZDx Specification Update Subgroup Meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2021-06-30-Specification-Update-Subgroup-meeting), [recording](https://public.huddle.com/b/eojJMY/index.html)
+* 2021-05-27: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Update-Subgroup-meeting-05-27-2021), [recording](https://public.huddle.com/b/zYLzrj/index.html)
+
+## v3.1 Development Cycle (October 2020-February 2021)
+* 2021-02-04: WZDx Specification Update Subgroup Meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Updated:-WZDx-Specification-Update-Subgroup-Meeting-%234,-2021-02-04), [recording](https://connectdot.connectsolutions.com/p0tig6bkxwj2/)
+* 2020-12-18: WZDx Specification Update Subgroup Meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Meeting-%233,-2020-12-18), [recording](https://connectdot.connectsolutions.com/p82vwr9xkmr5/)
+* 2020-11-30: WZDx Specification Update Subgroup Meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Meeting-%232,-2020-11-30), [recording](https://connectdot.connectsolutions.com/p2mlns5c6f9a/)
+* 2020-10-30: WZDx Specification Update Subgroup meeting #1 (kickoff): [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Kickoff-Meeting-Notes,-2020-10-30), [recording](https://connectdot.connectsolutions.com/pj2snqreo1up/)
+
+## v3.0 Development Cycle (March-July 2020)
+* 2020-07-16: WZDx v3 Specification Subgroup meeting #5: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-v3-Specification-Update-Subgroup-Meeting-Notes,-2020-07-16), [recording](https://connectdot.connectsolutions.com/p53kp6otir7d/)
+* 2020-07-09: WZDx v3 Specification Subgroup meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-v3-Specification-Update-Subgroup-Meeting-Notes,-2020-07-09), [recording](https://connectdot.connectsolutions.com/pzfqzsn0b0qx)
+* 2020-06-02: WZDx v3 Specification Subgroup meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-v3-Specification-Update-Subgroup-Meeting-Notes,-2020-06-02), [recording](https://connectdot.connectsolutions.com/pi3cibpd42mi/)
+* 2020-04-29: WZDx v3 Specification Subgroup meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-v3-Specification-Update-Subgroup-Meeting-Notes,-2020-04-29), [recording](https://connectdot.connectsolutions.com/pnaqzranm0je/)
+* 2020-03-26: WZDx v3 Specification Subgroup meeting #1: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-v3-Specification-Update-Subgroup-Meeting-Notes,-2020-03-26), [recording](https://connectdot.connectsolutions.com/pa2qjvla77fc/)
+
+## v2.0 Development Cycle (August-December 2019)
+* 2019-11-12: WZDx Specification Subgroup meeting #5: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-11-12), [recording](https://connectdot.connectsolutions.com/p2ox3i9y7wrz)
+* 2019-10-21: WZDx Specification Subgroup meeting #4: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-10-21), [recording](https://connectdot.connectsolutions.com/p6us1t8gp2uq/)
+* 2019-09-20: WZDx Specification Subgroup meeting #3: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-09-20), [recording](https://connectdot.connectsolutions.com/pgjvats14tyt)
+* 2019-08-28: WZDx Specification Subgroup meeting #2: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-08-28), [recording](https://connectdot.connectsolutions.com/pqev9i7et7n4/)
+* 2019-08-05: WZDx Specification Subgroup meeting #1: [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Subgroup-Meeting-Notes,-2019-08-05), [recording](https://connectdot.connectsolutions.com/pfo8b0m2h3f9/ )
