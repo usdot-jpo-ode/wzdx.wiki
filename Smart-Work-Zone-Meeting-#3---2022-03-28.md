@@ -1,6 +1,3 @@
-# WZDx Smart Work Zone Subgroup Kickoff Meeting
-January 31, 2022
-
 ## Purpose
 The objectives of this meeting were to discuss the outcome of the survey, review and discuss any GitHub issues, and to identify member advocates for prioritized issues.
 
