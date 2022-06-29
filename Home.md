@@ -76,7 +76,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 
 * [Charter-February 2022](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Worker-Presence-Subgroup-Charter) 
 * [Worker Presence Survey Report-March 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/blob/master/documents/Work_Zone_Data_Survey_Report_2021-03-08.pdf)
-* 2022-06-29: Worker Presence Subgroup meeting: [minutes](), [recording](https://usdot.zoomgov.com/rec/p5h_zyUx63Gw_GiG5-talmhE5-IAS_zbzj8AyocUNQN90AC5glEpdbtdsXhZFB_qqei1jvngucvTk.Ijz59TYRWOpCv2X0)
+* 2022-06-29: Worker Presence Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Worker-Presence-Subgroup-meeting,-2022-06-29), [recording](https://usdot.zoomgov.com/rec/play/xUZk5h_zyUx63Gw_GiG5-talmhE5-IAS_zbzj8AyocUNQN90AC5glEpdbtdsXhZFB_qqei1jvngucvTk.Ijz59TYRWOpCv2X0) (use passcode: *%tK15p@)
 * 2022-04-11: Worker Presence Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Worker-Presence-Subgroup-meeting,-2022-04-11), [recording](https://public.huddle.com/b/gWdZXj/index.html)
 
 * 2022-02-03: Worker Presence Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2022-02-03-Worker-Presence-Subgroup-meeting), [recording](https://public.huddle.com/b/npdEDP/index.html)
