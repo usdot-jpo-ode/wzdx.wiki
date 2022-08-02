@@ -97,6 +97,8 @@ Maaza: Active monitoring is always a need to have a human intervention even in c
 
 
 ## Participants
+Name | Organization
+--- | ---
 Donna Clark | American Traffic Safety Services Association
 Adam Carreon | Arizona DOT
 Jackie Beckwith | Association of Uncrewed Vehicle Systems International
