@@ -1,6 +1,6 @@
 ## Meeting Information
 Worker Presence Subgroup meeting  
-Date: June 29, 2022
+Date: June 29, 2022  
 Location: Virtual
 
 ### Objectives
