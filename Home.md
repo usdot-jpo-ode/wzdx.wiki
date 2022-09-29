@@ -1,6 +1,6 @@
 # **Work Zone Data Working Group Collaboration**
 ## Announcements
-* The Work Zone Data Working Group held its second and final meeting of the year on November 2, 2021. [Slides](https://public.huddle.com/b/ldlyDW/index.html), [recording](https://public.huddle.com/b/oVyqqq/index.html), and [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-11-02) of the meeting are now available. 
+* The Work Zone Data Working Group held its latest semi-annual meeting on July 25, 2022. [Slides](https://public.huddle.com/b/Xvorkk/index.html) and a [recording](https://public.huddle.com/b/gWPLnB/index.html) of the meeting are now available. 
 * The Work Zone Data Working Group held its first meeting of the year on March 16, 2021. The purpose of this meeting was to update WZDWG members on the latest developments of the three chartered Subgroups (Specification Update Subgroup, Worker Presence Subgroup, and the Technical Assistance Subgroup) and propose new subgroups for the next specification development cycle, as well as provide updates on the Work Zone Data Exchange (WZDx) Demonstration Grants. If you would like to review the proceedings from the meeting please see the [minutes](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-03-16) and [recording](https://connectdot.connectsolutions.com/pm5rwif2og6j/). 
 
 
@@ -29,12 +29,13 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ### Future Releases
 |Version |Type |Target Release |Status |
 |:---:|:------|:------|:------|
-|4.1 |Minor |August 2022|In Development|
+|4.2 |Minor |November 2022|In Development|
 
 ### Past Releases
 |Version |Type |Release Date |Status |Notes |
 |:----:|:------|:------|:------|:-----|
-|4.0|Major|2021-12-15|**Current** (Recommended)|[Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v40)
+|4.1|Minor|2022-09-19|**Current** (Recommended)|[Release Notes](https://github.com/usdot-jpo-ode/wzdx#wzdx-v41-september-2022)
+|4.0|Major|2021-12-15|Recommended|[Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v40)
 |3.1|Minor |[2021-04-30](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2021/05/Work_Zone_Data-Exchange_v3.1_Reference_Document.pdf)|Recommended| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v31)|
 |3.0|Major |[2020-09-22](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/09/Work_Zone_Data-Exchange_v3.0_Reference_Document.pdf)|Recommended| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v30); Release Webinar [Recording](http://itsa.adobeconnect.com/pj74s8ucfxkc/) and [Slides](https://www.transportation.gov/policy-initiatives/automated-vehicles/fgdcs-work-zone-data-exchange-wzdx)|
 |2.0|Major |[2020-02-11](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2020/02/Work_Zone_Data_Exchange_v2_Specification.pdf)|Not Supported| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v20)|
