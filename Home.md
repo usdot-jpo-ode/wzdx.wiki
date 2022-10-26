@@ -1,5 +1,6 @@
 # **Work Zone Data Working Group Collaboration**
 ## Announcements
+* The Work Zone Data Working Group will hold a meeting on November 21, 2022 from 2:00 pm - 3:30 pm (ET). Please contact AVDX@dot.gov if you did not receive an invitation and would like to attend. 
 * The Work Zone Data Working Group held its latest semi-annual meeting on July 25, 2022. [Slides](https://public.huddle.com/b/Xvorkk/index.html) and a [recording](https://public.huddle.com/b/gWPLnB/index.html) of the meeting are now available. 
 * The Work Zone Data Working Group released version 4.1 of the specification in September 2022. Please review the [release notes](https://github.com/usdot-jpo-ode/wzdx#wzdx-v41-september-2022) for more information on the updates. 
 
