@@ -99,7 +99,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ***
 ## **Smart Work Zone Device Data Subgroup**
 
-* 2022-10-24: WZDx Smart Work Zone Subgroup Meeting #2: minutes, [slides](https://public.huddle.com/b/KxzaEw/index.html), [recording](https://public.huddle.com/b/PBoRod/index.html)
+* 2022-10-24: WZDx Smart Work Zone Subgroup Meeting #2: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Meeting-%232-10-24-2022), [slides](https://public.huddle.com/b/KxzaEw/index.html), [recording](https://public.huddle.com/b/PBoRod/index.html)
 * 2022-09-26: WZDx Smart Work Zone Subgroup Meeting #1: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Meeting-%231-09-26-2022), [slides](https://public.huddle.com/b/PBoKwG/index.html), [recording](https://public.huddle.com/b/gkBaPB/index.html)
 * [Charter-January 2022](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Subgroup-Charter-(January-2022))
 * 2022-05-26: WZDx Smart Work Zone Subgroup Meeting #5: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Smart-Work-Zone-Meeting-%235-05-26-2022)
