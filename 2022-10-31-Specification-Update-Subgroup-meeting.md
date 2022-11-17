@@ -60,13 +60,13 @@ This issue was partly resolved in v4.1 by introducing new relationship type for 
 Proposed resolution:
 * Add an optional property to the WorkZoneRoadEvent object to provide information about the specific type of the work zone, such as the planned extent of a mobile operation, using a new enumerated type.
 
-New property on WorkZoneRoadEvent object:
+**New property on WorkZoneRoadEvent object:**
 
 Name | Type | Description | Conformance
 -- | -- | -- | --
 work_zone_type | WorkZoneType   (see above) | The   type of work zone road event, if applicable. | Optional
 
-New WorkZoneType enumerated type:
+**New WorkZoneType enumerated type:**
 
 Value | Description
 -- | --
