@@ -57,8 +57,8 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ## **Specification Update Subgroup**
 
 * [Charter-January 2022](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/WZDx-Specification-Update-Subgroup-Charter)
-* 2022-10-31: WZDx Specification Update Subgroup meeting: [recording](https://public.huddle.com/b/MDoZOg/index.html)
-* 2022-10-03: WZDx Specification Update Subgroup meeting: [recording](https://public.huddle.com/b/ZWRBxW/index.html)
+* 2022-10-31: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2022-10-31-Specification-Update-Subgroup-meeting), [recording](https://public.huddle.com/b/MDoZOg/index.html)
+* 2022-10-03: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/2022-10-03-Specification-Update-Subgroup-meeting), [recording](https://public.huddle.com/b/ZWRBxW/index.html)
 * 2022-06-07: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Update-Subgroup-meeting,-June-2022), [recording](https://public.huddle.com/b/EZzdlY/index.html)
 * 2022-05-05: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Update-Subgroup-meeting,-May-2022), [recording](https://public.huddle.com/b/NnBLPL/index.html)
 * 2022-04-04: WZDx Specification Update Subgroup meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Specification-Update-Subgroup-meeting---Apr-4,-2022), [recording](https://public.huddle.com/b/RgkaZN/index.html)
