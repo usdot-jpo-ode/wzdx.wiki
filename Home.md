@@ -34,7 +34,6 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ### Past Releases
 |Version |Type |Release Date |Status |Notes |
 |:----:|:------|:------|:------|:-----|
-|4.1|Minor|2022-12|Upcoming|
 |4.1|Minor|2022-09-19|**Current** (Recommended)|[Release Notes](https://github.com/usdot-jpo-ode/wzdx#wzdx-v41-september-2022)
 |4.0|Major|2021-12-15|Recommended|[Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v40)
 |3.1|Minor |[2021-04-30](https://communities.geoplatform.gov/ngda-transportation/wp-content/uploads/2021/05/Work_Zone_Data-Exchange_v3.1_Reference_Document.pdf)|Recommended| [Release Notes](https://github.com/usdot-jpo-ode/wzdx/blob/main/RELEASES.md#wzdx-specification-v31)|
