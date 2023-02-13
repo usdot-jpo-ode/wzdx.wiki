@@ -47,7 +47,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ## **Work Zone Data Working Group**
 
 * 2022-11-21: WZDWG meeting: minutes, [slides](https://public.huddle.com/b/dkYWoz/index.html), [recording](https://public.huddle.com/b/wOvqra/index.html)
-* 2022-07-25: WZDWG semi-annual meeting: minutes, [slides](https://public.huddle.com/b/Xvorkk/index.html), [recording](https://public.huddle.com/b/gWPLnB/index.html)
+* 2022-07-25: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/Work-Zone-Data-Working-Group-meeting,-7-25-2022), [slides](https://public.huddle.com/b/Xvorkk/index.html), [recording](https://public.huddle.com/b/gWPLnB/index.html)
 *  [Charter-May 2021](https://github.com/usdot-jpo-ode/jpo-wzdx/wiki/Work-Zone-Data-Working-Group-Charter)
 * 2021-11-02: WZDWG semi-annual meeting: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Semi-Annual-Meeting,-2021-11-02), [slides](https://public.huddle.com/b/ldlyDW/index.html), [recording](https://public.huddle.com/b/oVyqqq/index.html)
 * 2021-09-28: WZDWG Open Governance Conversation #2: [minutes](https://github.com/usdot-jpo-ode/wzdx/wiki/WZDWG-Open-Governance-Conversation-%232), [slides](https://public.huddle.com/b/oVMVJR/index.html)
