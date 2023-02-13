@@ -29,7 +29,7 @@ View upcoming WZDWG and subgroup meetings on the [WZDWG calendar](https://calend
 ### Future Releases
 |Version |Type |Target Release |Status |
 |:---:|:------|:------|:------|
-|4.2 |Minor |November 2022|In Development|
+|4.2 |Minor |February 2023|In Development|
 
 ### Past Releases
 |Version |Type |Release Date |Status |Notes |
